@@ -5,6 +5,7 @@ import glob
 import hashlib
 import json
 import os
+import shutil
 import time
 import subprocess
 import sys
@@ -23,7 +24,7 @@ from PySide6.QtWidgets import (
 from . import outfit, season, swap
 
 APP = "MHUR Skin Swapper"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 
 
 def base_dir() -> str:
@@ -69,7 +70,21 @@ def default_config() -> dict:
     first = lambda xs: next((x for x in xs if os.path.exists(x)), "")
     return {"exporter": first(cand_exp), "blender": first(cand_bl), "ue_cmd": "",
             "game_paks": first(cand_paks), "aes": "", "output": downloads_dir(),
-            "work": os.path.join(BASE, "work"), "season": ""}
+            "work": os.path.join(BASE, "work"), "season": "",
+            "mods_dir": "", "copy_to_mods": True}
+
+
+def mods_dir(cfg: dict) -> str:
+    """The game's ~Mods folder: set in Settings, or worked out from the Paks folder."""
+    if cfg.get("mods_dir"):
+        return cfg["mods_dir"]
+    paks = cfg.get("game_paks") or ""
+    if paks and os.path.isdir(paks):
+        for name in ("~Mods", "~mods"):
+            if os.path.isdir(os.path.join(paks, name)):
+                return os.path.join(paks, name)
+        return os.path.join(paks, "~Mods")
+    return ""
 
 
 def load_config() -> dict:
@@ -77,7 +92,8 @@ def load_config() -> dict:
     if os.path.exists(CONFIG):
         try:
             saved = json.load(open(CONFIG, encoding="utf-8"))
-            cfg.update({k: v for k, v in saved.items() if v or k not in cfg or not cfg[k]})
+            # keep a detected default only when the saved value is an empty string
+            cfg.update({k: v for k, v in saved.items() if v != "" or not cfg.get(k)})
         except Exception:
             pass
     return cfg
@@ -218,7 +234,8 @@ class SettingsDialog(QDialog):
         ("ue_cmd", "UE 4.27 (UE4Editor-Cmd.exe or engine folder)", "file"),
         ("game_paks", "Game Paks folder (…\\HerovsGame\\Content\\Paks)", "dir"),
         ("aes", "Game AES key (0x…)", "text"),
-        ("output", "Output folder (finished .pak files)", "dir"),
+        ("output", "Save finished .pak files to (default: Downloads)", "dir"),
+        ("mods_dir", "Game ~Mods folder (empty = Paks\\~Mods)", "dir"),
         ("work", "Work folder (temporary files)", "dir"),
     ]
 
@@ -239,6 +256,9 @@ class SettingsDialog(QDialog):
                 row.addWidget(b)
             self.edits[key] = e
             lay.addRow(label, row)
+        self.copy_cb = QCheckBox("Also copy every finished .pak into the game's ~Mods folder")
+        self.copy_cb.setChecked(bool(self.cfg.get("copy_to_mods", True)))
+        lay.addRow(self.copy_cb)
         note = QLabel("Slot swap only needs the mod. Outfit transfer also needs MhurExport + Blender, "
                       "and Unreal Engine 4.27 to cook the new model. Game Paks + AES key give exact "
                       "results; without them the original models are downloaded from ultrarumble.com.")
@@ -259,7 +279,9 @@ class SettingsDialog(QDialog):
             e.setText(os.path.normpath(p))
 
     def values(self):
-        return {k: e.text().strip() for k, e in self.edits.items()}
+        v = {k: e.text().strip() for k, e in self.edits.items()}
+        v["copy_to_mods"] = self.copy_cb.isChecked()
+        return v
 
 
 # --------------------------------------------------------------------------- main window
@@ -462,6 +484,11 @@ class Main(QMainWindow):
         self.btn_build.setMinimumHeight(44)
         self.btn_build.setStyleSheet("font-size:15px;font-weight:600")
         self.btn_build.clicked.connect(self.build)
+        self.cb_copy = QCheckBox("Also put it straight into my game's ~Mods folder "
+                                 "(a copy is always saved to Downloads)")
+        self.cb_copy.setChecked(bool(self.cfg.get("copy_to_mods", True)))
+        self.cb_copy.toggled.connect(self._copy_toggled)
+        l.addWidget(self.cb_copy)
         l.addWidget(self.btn_build)
         l.addStretch()
         return w
@@ -766,21 +793,52 @@ class Main(QMainWindow):
             return outfit.build_pak(self.mod, self.slot, ch, folder, self.plan, merged, transfer, hide, out, t, log=log)
         self.run(job, done=self._built)
 
+    def _copy_toggled(self, on):
+        self.cfg["copy_to_mods"] = bool(on)
+        save_config(self.cfg)
+
+    def copy_to_mods(self, out: str) -> tuple[str, str]:
+        """Copy a finished .pak into ~Mods. Returns (copied path, problem)."""
+        if not (self.cfg.get("copy_to_mods", True) and out.lower().endswith(".pak") and os.path.isfile(out)):
+            return "", ""
+        d = mods_dir(self.cfg)
+        if not d:
+            return "", ("Your game folder isn't set, so it wasn't copied to ~Mods.\n"
+                        "Set 'Game Paks folder' in Settings to turn this on.")
+        try:
+            os.makedirs(d, exist_ok=True)
+            dst = os.path.join(d, os.path.basename(out))
+            shutil.copy2(out, dst)
+            return dst, ""
+        except OSError as e:
+            return "", f"Couldn't copy it to {d}: {e}"
+
     def _built(self, out):
-        self.log(f"Done: {out}")
+        self.log(f"Saved: {out}")
+        copied, problem = self.copy_to_mods(out)
+        if copied:
+            self.log(f"Copied into the game: {copied}")
+        if problem:
+            self.log(problem)
         box = QMessageBox(self)
         box.setWindowTitle(APP)
         box.setIcon(QMessageBox.Information)
-        box.setText(f"Your mod is ready:\n{os.path.basename(out)}\n\nSaved in:\n{os.path.dirname(out)}")
-        box.setInformativeText("To use it, copy the .pak into  …\\HerovsGame\\Content\\Paks\\~Mods\\")
-        show = box.addButton("Show in folder", QMessageBox.ActionRole)
+        text = f"Your mod is ready:\n{os.path.basename(out)}\n\nSaved in:\n{os.path.dirname(out)}"
+        if copied:
+            text += f"\n\nAlso copied into your game's mods folder:\n{os.path.dirname(copied)}\nJust start the game."
+        box.setText(text)
+        box.setInformativeText(problem or ("" if copied else
+                               "To use it, copy the .pak into  …\\HerovsGame\\Content\\Paks\\~Mods\\"))
+        show = box.addButton("Show in Downloads", QMessageBox.ActionRole)
+        show_mods = box.addButton("Show in ~Mods", QMessageBox.ActionRole) if copied else None
         box.addButton(QMessageBox.Ok)
         box.exec()
-        if box.clickedButton() is show:
+        target = out if box.clickedButton() is show else copied if (show_mods and box.clickedButton() is show_mods) else ""
+        if target:
             if sys.platform == "win32":
-                subprocess.Popen(["explorer", "/select,", os.path.normpath(out)])
+                subprocess.Popen(["explorer", "/select,", os.path.normpath(target)])
             else:
-                QDesktopServices.openUrl(QUrl.fromLocalFile(os.path.dirname(out)))
+                QDesktopServices.openUrl(QUrl.fromLocalFile(os.path.dirname(target)))
 
     # ---------------- misc
     def open_settings(self):
@@ -788,6 +846,7 @@ class Main(QMainWindow):
         if d.exec():
             self.cfg.update(d.values())
             save_config(self.cfg)
+            self.cb_copy.setChecked(bool(self.cfg.get("copy_to_mods", True)))
             self.log("Settings saved.")
 
     def open_output(self):

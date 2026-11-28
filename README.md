@@ -41,7 +41,7 @@ Click **Preview** before building to see a render of mod | target | result.
   Having the game paks set lets the app use the exact original meshes and material paths. Without them it falls back to the public ultrarumble.com viewer models.
 
 ## Using the result
-- The finished `.pak` is saved to your **Downloads** folder (change it in Settings → Output folder). Copy it to `…\HerovsGame\Content\Paks\~Mods\` (create the folder if needed). The name must end in `_P.pak`, and the app does this for you.
+- The finished `.pak` is always saved to your **Downloads** folder. If your game's Paks folder is set in Settings, a copy is also put straight into `…\HerovsGame\Content\Paks\~Mods\` (created if missing), so you can just start the game. Untick "Also put it straight into my game's ~Mods folder" on the Swap page to turn that off. The name always ends in `_P.pak`.
 - Mods need the Steam launch option `-fileopenlog`.
 - Remove the original mod if both target the same slot.
 
