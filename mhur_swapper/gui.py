@@ -44,6 +44,20 @@ CONFIG = os.path.join(BASE, "config.json")
 
 
 # --------------------------------------------------------------------------- config
+def downloads_dir() -> str:
+    """The user's Downloads folder (finished .pak files go here by default)."""
+    d = os.path.join(os.path.expanduser("~"), "Downloads")
+    if sys.platform == "win32":
+        try:  # honours a moved Downloads folder
+            import winreg
+            with winreg.OpenKey(winreg.HKEY_CURRENT_USER,
+                                r"Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders") as k:
+                d = winreg.QueryValueEx(k, "{374DE290-123F-4565-9164-39C4925E467B}")[0]
+        except OSError:
+            pass
+    return d
+
+
 def default_config() -> dict:
     cand_exp = [os.path.join(BASE, "tools", "MhurExport", "MhurExport.exe"),
                 os.path.join(BASE, "exporter", "bin", "Release", "net10.0", "MhurExport.dll")]
@@ -54,7 +68,7 @@ def default_config() -> dict:
                  r"D:\SteamLibrary\steamapps\common\MyHeroUltraRumble\HerovsGame\Content\Paks"]
     first = lambda xs: next((x for x in xs if os.path.exists(x)), "")
     return {"exporter": first(cand_exp), "blender": first(cand_bl), "ue_cmd": "",
-            "game_paks": first(cand_paks), "aes": "", "output": os.path.join(BASE, "output"),
+            "game_paks": first(cand_paks), "aes": "", "output": downloads_dir(),
             "work": os.path.join(BASE, "work"), "season": ""}
 
 
@@ -730,7 +744,7 @@ class Main(QMainWindow):
     def build(self):
         if not (self.mod and self.slot and self.dst_char and self.dst_skin):
             return
-        out_dir = self.cfg.get("output") or os.path.join(BASE, "output")
+        out_dir = self.cfg.get("output") or downloads_dir()
         os.makedirs(out_dir, exist_ok=True)
         ch, folder = self.dst_char.ch, self.dst_skin.folder
         if self.rb_slot.isChecked():
@@ -754,7 +768,19 @@ class Main(QMainWindow):
 
     def _built(self, out):
         self.log(f"Done: {out}")
-        QMessageBox.information(self, APP, f"Saved:\n{out}\n\nCopy it to  …\\HerovsGame\\Content\\Paks\\~Mods\\")
+        box = QMessageBox(self)
+        box.setWindowTitle(APP)
+        box.setIcon(QMessageBox.Information)
+        box.setText(f"Your mod is ready:\n{os.path.basename(out)}\n\nSaved in:\n{os.path.dirname(out)}")
+        box.setInformativeText("To use it, copy the .pak into  …\\HerovsGame\\Content\\Paks\\~Mods\\")
+        show = box.addButton("Show in folder", QMessageBox.ActionRole)
+        box.addButton(QMessageBox.Ok)
+        box.exec()
+        if box.clickedButton() is show:
+            if sys.platform == "win32":
+                subprocess.Popen(["explorer", "/select,", os.path.normpath(out)])
+            else:
+                QDesktopServices.openUrl(QUrl.fromLocalFile(os.path.dirname(out)))
 
     # ---------------- misc
     def open_settings(self):
@@ -765,7 +791,7 @@ class Main(QMainWindow):
             self.log("Settings saved.")
 
     def open_output(self):
-        p = self.cfg.get("output") or os.path.join(BASE, "output")
+        p = self.cfg.get("output") or downloads_dir()
         os.makedirs(p, exist_ok=True)
         QDesktopServices.openUrl(QUrl.fromLocalFile(p))
 
