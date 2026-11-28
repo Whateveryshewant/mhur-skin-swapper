@@ -1,4 +1,6 @@
-# MHUR Skin Swapper
+<p align="center"><img src="docs/banner.jpg" alt="MHUR Skin Swapper" width="100%"></p>
+
+# <img src="assets/icon.png" width="40" align="top"> MHUR Skin Swapper
 
 A desktop tool for **My Hero Ultra Rumble** that moves skin mods (`.pak`) onto a different character or skin.
 

@@ -24,7 +24,7 @@ from PySide6.QtWidgets import (
 from . import outfit, season, swap
 
 APP = "MHUR Skin Swapper"
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 
 
 def base_dir() -> str:
@@ -859,6 +859,15 @@ def main():
     app = QApplication(sys.argv)
     app.setApplicationName(APP)
     app.setStyle("Fusion")
+    icon = os.path.join(resource_dir(), "assets", "icon.png")
+    if os.path.exists(icon):
+        app.setWindowIcon(QIcon(icon))
+    if sys.platform == "win32":  # show our icon (not Python's) on the taskbar
+        try:
+            import ctypes
+            ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("MHURSkinSwapper")
+        except Exception:
+            pass
     w = Main()
     w.show()
     if len(sys.argv) > 1 and sys.argv[1].lower().endswith(".pak"):
