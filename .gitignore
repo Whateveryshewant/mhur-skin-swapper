@@ -1,0 +1,10 @@
+bin/
+obj/
+work/
+cache/
+output/
+build/
+dist/
+config.json
+__pycache__/
+*.spec

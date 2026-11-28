@@ -1,0 +1,5139 @@
+{
+ "label": "Current season (Nov 2026)",
+ "created": "2026-11-28 00:07",
+ "characters": [
+  {
+   "code": 1,
+   "ch": "Ch001",
+   "name": "Izuku Midoriya",
+   "face": "https://ultrarumble.com/assets/Character/Ch001/GUI/FaceIcon/T_ui_com_cahraface_Ch001.png",
+   "skins": [
+    {
+     "code": 1000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch001_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 1001100,
+     "name": "Shoot Style",
+     "mesh": "SK_Ch001_EqB1_00",
+     "folder": "Eq/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1001100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Shoot Style (Villain Style)"
+     ]
+    },
+    {
+     "code": 1003100,
+     "name": "Undefeatable",
+     "mesh": "SK_Ch001_EqD1_00",
+     "folder": "Eq/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1003100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Undefeatable (Villain Style)",
+      "Undefeatable (Heat)",
+      "Undefeatable (Combat)",
+      "Undefeatable (Fancy)",
+      "Undefeatable (Dangerous)"
+     ]
+    },
+    {
+     "code": 1004100,
+     "name": "Full Cowling 100%",
+     "mesh": "SK_Ch001_EqE1_00",
+     "folder": "Eq/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1004100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Full Cowling 100% (Villain Style)",
+      "Full Cowling 100% (Heat)",
+      "Full Cowling 100% (Combat)",
+      "Full Cowling 100% (Fancy)",
+      "Full Cowling 100% (Dangerous)"
+     ]
+    },
+    {
+     "code": 1005100,
+     "name": "Hero Costume Gran Torino ver.",
+     "mesh": "SK_Ch001_EqF1_00",
+     "folder": "Eq/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1005100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Hero Costume Gran Torino ver. (Combat)"
+     ]
+    },
+    {
+     "code": 1006100,
+     "name": "Costume ε",
+     "mesh": "SK_Ch001_EqG1_00",
+     "folder": "Eq/G1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1006100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Costume ε (Villain Style)",
+      "Costume ε (Heat)",
+      "Costume ε (Combat)",
+      "Costume ε (Fancy)",
+      "Costume ε (Dangerous)"
+     ]
+    },
+    {
+     "code": 1100100,
+     "name": "Casual Wear",
+     "mesh": "SK_Ch001_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1100100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Casual Wear (Villain Style)",
+      "Casual Wear (Heat)",
+      "Casual Wear (Combat)",
+      "Casual Wear (Fancy)",
+      "Casual Wear (Dangerous)"
+     ]
+    },
+    {
+     "code": 1200100,
+     "name": "U.A. Track Suit",
+     "mesh": "SK_Ch001_JsA1_00",
+     "folder": "Js/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1200100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "U.A. Track Suit (Villain Style)",
+      "U.A. Track Suit (Heat)",
+      "U.A. Track Suit (Fancy)"
+     ]
+    },
+    {
+     "code": 1300100,
+     "name": "Casual Style",
+     "mesh": "SK_Ch001_SpA1_00",
+     "folder": "Sp/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1300100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Style (Villain Style)",
+      "Casual Style (Heat)",
+      "Casual Style (Combat)",
+      "Casual Style (Fancy)",
+      "Casual Style (Dangerous)"
+     ]
+    },
+    {
+     "code": 1301100,
+     "name": "Parallel World",
+     "mesh": "SK_Ch001_SpB1_00",
+     "folder": "Sp/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1301100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Parallel World (Villain Style)",
+      "Parallel World (Heat)",
+      "Parallel World (Combat)",
+      "Parallel World (Fancy)",
+      "Parallel World (Dangerous)"
+     ]
+    },
+    {
+     "code": 1302100,
+     "name": "Kung Fu Outfit",
+     "mesh": "SK_Ch001_SpC1_00",
+     "folder": "Sp/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1302100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Kung Fu Outfit (Villain Style)",
+      "Kung Fu Outfit (Heat)",
+      "Kung Fu Outfit (Combat)",
+      "Kung Fu Outfit (Fancy)",
+      "Kung Fu Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 1303100,
+     "name": "Festival Jinbei",
+     "mesh": "SK_Ch001_SpD1_00",
+     "folder": "Sp/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1303100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Jinbei (Villain Style)",
+      "Festival Jinbei (Heat)",
+      "Festival Jinbei (Combat)",
+      "Festival Jinbei (Fancy)",
+      "Festival Jinbei (Dangerous)"
+     ]
+    },
+    {
+     "code": 1305100,
+     "name": "Christmas Santa Costume",
+     "mesh": "SK_Ch001_SpF1_00",
+     "folder": "Sp/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1305100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Christmas Santa Costume (Villain Style)",
+      "Christmas Santa Costume (Heat)",
+      "Christmas Santa Costume (Combat)",
+      "Christmas Santa Costume (Fancy)",
+      "Christmas Santa Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 1307100,
+     "name": "Volunteer Activities",
+     "mesh": "SK_Ch001_SpH1_00",
+     "folder": "Sp/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1307100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Volunteer Activities (Navy)",
+      "Volunteer Activities (Orange)",
+      "Volunteer Activities (Black)",
+      "Volunteer Activities (Pink)",
+      "Volunteer Activities (Sky Blue)"
+     ]
+    },
+    {
+     "code": 1312100,
+     "name": "100 Million Copies Commemorative Costume",
+     "mesh": "SK_Ch001_SpM1_00",
+     "folder": "Sp/M1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1312100_S.png",
+     "rarity": "essr",
+     "colors": []
+    },
+    {
+     "code": 1402100,
+     "name": "Old Uniform",
+     "mesh": "SK_Ch001_UsC1_00",
+     "folder": "Us/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1402100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Old Uniform (Villain Style)",
+      "Old Uniform (Heat)",
+      "Old Uniform (Combat)",
+      "Old Uniform (Fancy)",
+      "Old Uniform (Dangerous)"
+     ]
+    },
+    {
+     "code": 1600100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch001_OrA1_00",
+     "folder": "Or/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1600100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 1618100,
+     "name": "Summer Leisure",
+     "mesh": "SK_Ch001_OrS1_00",
+     "folder": "Or/S1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch001/GUI/Costume/S/T_ui_Thumb_4_1618100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Summer Leisure (Combat)",
+      "Summer Leisure (Fancy)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 2,
+   "ch": "Ch002",
+   "name": "Katsuki Bakugo",
+   "face": "https://ultrarumble.com/assets/Character/Ch002/GUI/FaceIcon/T_ui_com_cahraface_Ch002.png",
+   "skins": [
+    {
+     "code": 2000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch002_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 2000100,
+     "name": "Open-Faced",
+     "mesh": "SK_Ch002_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2000100_S.png",
+     "rarity": "essr",
+     "colors": []
+    },
+    {
+     "code": 2001100,
+     "name": "Hero Costume Winter ver.",
+     "mesh": "SK_Ch002_EqB1_00",
+     "folder": "Eq/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2001100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Costume Winter ver. (Villain Style)",
+      "Hero Costume Winter ver. (Heat)",
+      "Hero Costume Winter ver. (Combat)",
+      "Hero Costume Winter ver. (Fancy)",
+      "Hero Costume Winter ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 2003100,
+     "name": "Undefeatable",
+     "mesh": "SK_Ch002_EqD1_00",
+     "folder": "Eq/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2003100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Undefeatable (Villain Style)",
+      "Undefeatable (Heat)",
+      "Undefeatable (Combat)",
+      "Undefeatable (Fancy)",
+      "Undefeatable (Dangerous)"
+     ]
+    },
+    {
+     "code": 2005100,
+     "name": "Hero Costume All Might ver.",
+     "mesh": "SK_Ch002_EqF1_00",
+     "folder": "Eq/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2005100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Costume All Might ver. (Villain Style)",
+      "Hero Costume All Might ver. (Heat)",
+      "Hero Costume All Might ver. (Combat)",
+      "Hero Costume All Might ver. (Fancy)",
+      "Hero Costume All Might ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 2006100,
+     "name": "Strafe Panzer",
+     "mesh": "SK_Ch002_EqG1_00",
+     "folder": "Eq/G1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2006100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Strafe Panzer (Villain Style)",
+      "Strafe Panzer (Heat)",
+      "Strafe Panzer (Combat)",
+      "Strafe Panzer (Fancy)",
+      "Strafe Panzer (Dangerous)"
+     ]
+    },
+    {
+     "code": 2100100,
+     "name": "Casual Wear",
+     "mesh": "SK_Ch002_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2100100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Casual Wear (Combat)",
+      "Casual Wear (Dangerous)"
+     ]
+    },
+    {
+     "code": 2200100,
+     "name": "U.A. Track Suit",
+     "mesh": "SK_Ch002_JsA1_00",
+     "folder": "Js/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2200100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "U.A. Track Suit (Villain Style)",
+      "U.A. Track Suit (Heat)",
+      "U.A. Track Suit (Combat)",
+      "U.A. Track Suit (Fancy)",
+      "U.A. Track Suit (Dangerous)"
+     ]
+    },
+    {
+     "code": 2300100,
+     "name": "Casual Style",
+     "mesh": "SK_Ch002_SpA1_00",
+     "folder": "Sp/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2300100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Style (Villain Style)",
+      "Casual Style (Heat)",
+      "Casual Style (Combat)",
+      "Casual Style (Fancy)",
+      "Casual Style (Dangerous)"
+     ]
+    },
+    {
+     "code": 2301100,
+     "name": "Parallel World",
+     "mesh": "SK_Ch002_SpB1_00",
+     "folder": "Sp/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2301100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Parallel World (Villain Style)",
+      "Parallel World (Heat)",
+      "Parallel World (Combat)",
+      "Parallel World (Fancy)",
+      "Parallel World (Dangerous)"
+     ]
+    },
+    {
+     "code": 2302100,
+     "name": "Kung Fu Outfit",
+     "mesh": "SK_Ch002_SpC1_00",
+     "folder": "Sp/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2302100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Kung Fu Outfit (Villain Style)",
+      "Kung Fu Outfit (Heat)",
+      "Kung Fu Outfit (Combat)",
+      "Kung Fu Outfit (Fancy)",
+      "Kung Fu Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 2304100,
+     "name": "Festival Outfit",
+     "mesh": "SK_Ch002_SpE1_00",
+     "folder": "Sp/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2304100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Outfit (Villain Style)",
+      "Festival Outfit (Heat)",
+      "Festival Outfit (Combat)",
+      "Festival Outfit (Fancy)",
+      "Festival Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 2305100,
+     "name": "Christmas Santa Costume",
+     "mesh": "SK_Ch002_SpF1_00",
+     "folder": "Sp/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2305100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Christmas Santa Costume (Villain Style)",
+      "Christmas Santa Costume (Heat)",
+      "Christmas Santa Costume (Combat)",
+      "Christmas Santa Costume (Fancy)",
+      "Christmas Santa Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 2307100,
+     "name": "Volunteer Activities",
+     "mesh": "SK_Ch002_SpH1_00",
+     "folder": "Sp/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2307100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Volunteer Activities (Navy)"
+     ]
+    },
+    {
+     "code": 2312100,
+     "name": "100 Million Copies Commemorative Costume",
+     "mesh": "SK_Ch002_SpM1_00",
+     "folder": "Sp/M1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2312100_S.png",
+     "rarity": "essr",
+     "colors": []
+    },
+    {
+     "code": 2400100,
+     "name": "U.A. Summer Uniform",
+     "mesh": "SK_Ch002_UsA1_00",
+     "folder": "Us/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2400100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "U.A. Summer Uniform (Villain Style)",
+      "U.A. Summer Uniform (Combat)",
+      "U.A. Summer Uniform (Dangerous)"
+     ]
+    },
+    {
+     "code": 2402100,
+     "name": "Old Uniform",
+     "mesh": "SK_Ch002_UsC1_00",
+     "folder": "Us/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2402100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Old Uniform (Villain Style)",
+      "Old Uniform (Heat)",
+      "Old Uniform (Combat)",
+      "Old Uniform (Fancy)",
+      "Old Uniform (Dangerous)"
+     ]
+    },
+    {
+     "code": 2600100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch002_OrA1_00",
+     "folder": "Or/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2600100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 2607100,
+     "name": "Quirk Assist Gear",
+     "mesh": "SK_Ch002_OrH1_00",
+     "folder": "Or/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2607100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Quirk Assist Gear (Villain Style)",
+      "Quirk Assist Gear (Heat)",
+      "Quirk Assist Gear (Combat)",
+      "Quirk Assist Gear (Fancy)",
+      "Quirk Assist Gear (Dangerous)"
+     ]
+    },
+    {
+     "code": 2618100,
+     "name": "Summer Leisure",
+     "mesh": "SK_Ch002_OrS1_00",
+     "folder": "Or/S1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2618100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Summer Leisure (Villain Style)",
+      "Summer Leisure (Heat)",
+      "Summer Leisure (Combat)",
+      "Summer Leisure (Fancy)",
+      "Summer Leisure (Dangerous)"
+     ]
+    },
+    {
+     "code": 2619100,
+     "name": "Playing Cards - Spades",
+     "mesh": "SK_Ch002_OrT1_00",
+     "folder": "Or/T1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch002/GUI/Costume/S/T_ui_Thumb_4_2619100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Playing Cards - Spades (Burning)",
+      "Playing Cards - Spades (Horizon)",
+      "Playing Cards - Spades (Maple)",
+      "Playing Cards - Spades (Marine)",
+      "Playing Cards - Spades (Lemongrass)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 3,
+   "ch": "Ch003",
+   "name": "Ochaco Uraraka",
+   "face": "https://ultrarumble.com/assets/Character/Ch003/GUI/FaceIcon/T_ui_com_cahraface_Ch003.png",
+   "skins": [
+    {
+     "code": 3000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch003_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 3000100,
+     "name": "Open-Faced",
+     "mesh": "SK_Ch003_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3000100_S.png",
+     "rarity": "essr",
+     "colors": []
+    },
+    {
+     "code": 3001100,
+     "name": "Hero Costume Beta ver.",
+     "mesh": "SK_Ch003_EqB1_00",
+     "folder": "Eq/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3001100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Hero Costume Beta ver. (Villain Style)",
+      "Hero Costume Beta ver. (Heat)",
+      "Hero Costume Beta ver. (Combat)",
+      "Hero Costume Beta ver. (Fancy)",
+      "Hero Costume Beta ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 3100100,
+     "name": "Casual Wear",
+     "mesh": "SK_Ch003_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Wear (Villain Style)",
+      "Casual Wear (Heat)",
+      "Casual Wear (Combat)",
+      "Casual Wear (Fancy)",
+      "Casual Wear (Dangerous)"
+     ]
+    },
+    {
+     "code": 3201100,
+     "name": "U.A. Track Suit",
+     "mesh": "SK_Ch003_JsB1_00",
+     "folder": "Js/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3201100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "U.A. Track Suit (Villain Style)",
+      "U.A. Track Suit (Heat)",
+      "U.A. Track Suit (Combat)",
+      "U.A. Track Suit (Fancy)"
+     ]
+    },
+    {
+     "code": 3301100,
+     "name": "Parallel World",
+     "mesh": "SK_Ch003_SpB1_00",
+     "folder": "Sp/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3301100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Parallel World (Villain Style)",
+      "Parallel World (Heat)",
+      "Parallel World (Combat)",
+      "Parallel World (Fancy)",
+      "Parallel World (Dangerous)"
+     ]
+    },
+    {
+     "code": 3302100,
+     "name": "Quipao",
+     "mesh": "SK_Ch003_SpC1_00",
+     "folder": "Sp/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3302100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Quipao (Villain Style)",
+      "Quipao (Heat)",
+      "Quipao (Combat)",
+      "Quipao (Fancy)",
+      "Quipao (Dangerous)"
+     ]
+    },
+    {
+     "code": 3303100,
+     "name": "Festival Yukata",
+     "mesh": "SK_Ch003_SpD1_00",
+     "folder": "Sp/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3303100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Yukata (Villain Style)",
+      "Festival Yukata (Heat)",
+      "Festival Yukata (Combat)",
+      "Festival Yukata (Fancy)",
+      "Festival Yukata (Dangerous)"
+     ]
+    },
+    {
+     "code": 3305100,
+     "name": "Christmas Santa Costume",
+     "mesh": "SK_Ch003_SpF1_00",
+     "folder": "Sp/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3305100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Christmas Santa Costume (Villain Style)",
+      "Christmas Santa Costume (Heat)",
+      "Christmas Santa Costume (Combat)",
+      "Christmas Santa Costume (Fancy)",
+      "Christmas Santa Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 3307100,
+     "name": "Volunteer Activities",
+     "mesh": "SK_Ch003_SpH1_00",
+     "folder": "Sp/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3307100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Volunteer Activities (Navy)"
+     ]
+    },
+    {
+     "code": 3402100,
+     "name": "Old Uniform",
+     "mesh": "SK_Ch003_UsC1_00",
+     "folder": "Us/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3402100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Old Uniform (Villain Style)",
+      "Old Uniform (Heat)",
+      "Old Uniform (Combat)",
+      "Old Uniform (Fancy)",
+      "Old Uniform (Dangerous)"
+     ]
+    },
+    {
+     "code": 3601100,
+     "name": "Kunoichi",
+     "mesh": "SK_Ch003_OrB1_00",
+     "folder": "Or/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3601100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Kunoichi (Villain Style)",
+      "Kunoichi (Heat)",
+      "Kunoichi (Combat)",
+      "Kunoichi (Fancy)",
+      "Kunoichi (Dangerous)"
+     ]
+    },
+    {
+     "code": 3608100,
+     "name": "Superstar Idol",
+     "mesh": "SK_Ch003_OrI1_00",
+     "folder": "Or/I1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3608100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Superstar Idol (Viola)",
+      "Superstar Idol (Scarlet)",
+      "Superstar Idol (Apricot)",
+      "Superstar Idol (Mimosa)",
+      "Superstar Idol (Ranunculus)"
+     ]
+    },
+    {
+     "code": 3618100,
+     "name": "Summer Leisure",
+     "mesh": "SK_Ch003_OrS1_00",
+     "folder": "Or/S1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch003/GUI/Costume/S/T_ui_Thumb_4_3618100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Summer Leisure (Villain Style)",
+      "Summer Leisure (Heat)",
+      "Summer Leisure (Combat)",
+      "Summer Leisure (Fancy)",
+      "Summer Leisure (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 4,
+   "ch": "Ch004",
+   "name": "Shoto Todoroki",
+   "face": "https://ultrarumble.com/assets/Character/Ch004/GUI/FaceIcon/T_ui_com_cahraface_Ch004.png",
+   "skins": [
+    {
+     "code": 4000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch004_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 4000100,
+     "name": "Hero Costume Beta ver.",
+     "mesh": "SK_Ch004_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4000100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Hero Costume Beta ver. (Heat)",
+      "Hero Costume Beta ver. (Fancy)",
+      "Hero Costume Beta ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 4001100,
+     "name": "Hero Costume Alpha ver.",
+     "mesh": "SK_Ch004_EqB1_00",
+     "folder": "Eq/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4001100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Costume Alpha ver. (Villain Style)",
+      "Hero Costume Alpha ver. (Heat)",
+      "Hero Costume Alpha ver. (Combat)",
+      "Hero Costume Alpha ver. (Fancy)",
+      "Hero Costume Alpha ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 4003100,
+     "name": "Undefeatable",
+     "mesh": "SK_Ch004_EqD1_00",
+     "folder": "Eq/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4003100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Undefeatable (Villain Style)",
+      "Undefeatable (Heat)",
+      "Undefeatable (Combat)",
+      "Undefeatable (Fancy)",
+      "Undefeatable (Dangerous)"
+     ]
+    },
+    {
+     "code": 4005100,
+     "name": "U.A. Track Suit Iida Custom ver.",
+     "mesh": "SK_Ch004_EqF1_00",
+     "folder": "Eq/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4005100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "U.A. Track Suit Iida Custom ver. (Combat)",
+      "U.A. Track Suit Iida Custom ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 4200100,
+     "name": "U.A. Track Suit",
+     "mesh": "SK_Ch004_JsA1_00",
+     "folder": "Js/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4200100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "U.A. Track Suit (Combat)"
+     ]
+    },
+    {
+     "code": 4300100,
+     "name": "Casual Style",
+     "mesh": "SK_Ch004_SpA1_00",
+     "folder": "Sp/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4300100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Style (Villain Style)",
+      "Casual Style (Heat)",
+      "Casual Style (Combat)",
+      "Casual Style (Fancy)",
+      "Casual Style (Dangerous)"
+     ]
+    },
+    {
+     "code": 4301100,
+     "name": "Parallel World",
+     "mesh": "SK_Ch004_SpB1_00",
+     "folder": "Sp/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4301100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Parallel World (Villain Style)",
+      "Parallel World (Heat)",
+      "Parallel World (Combat)",
+      "Parallel World (Fancy)",
+      "Parallel World (Dangerous)"
+     ]
+    },
+    {
+     "code": 4302100,
+     "name": "Kung Fu Outfit",
+     "mesh": "SK_Ch004_SpC1_00",
+     "folder": "Sp/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4302100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Kung Fu Outfit (Villain Style)",
+      "Kung Fu Outfit (Heat)",
+      "Kung Fu Outfit (Combat)",
+      "Kung Fu Outfit (Fancy)",
+      "Kung Fu Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 4303100,
+     "name": "Festival Jinbei",
+     "mesh": "SK_Ch004_SpD1_00",
+     "folder": "Sp/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4303100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Jinbei (Villain Style)",
+      "Festival Jinbei (Heat)",
+      "Festival Jinbei (Combat)",
+      "Festival Jinbei (Fancy)",
+      "Festival Jinbei (Dangerous)"
+     ]
+    },
+    {
+     "code": 4307100,
+     "name": "Volunteer Activities",
+     "mesh": "SK_Ch004_SpH1_00",
+     "folder": "Sp/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4307100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Volunteer Activities (Navy)",
+      "Volunteer Activities (Orange)",
+      "Volunteer Activities (Green)",
+      "Volunteer Activities (Pink)",
+      "Volunteer Activities (Black)"
+     ]
+    },
+    {
+     "code": 4312100,
+     "name": "100 Million Copies Commemorative Costume",
+     "mesh": "SK_Ch004_SpM1_00",
+     "folder": "Sp/M1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4312100_S.png",
+     "rarity": "essr",
+     "colors": []
+    },
+    {
+     "code": 4600100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch004_OrA1_00",
+     "folder": "Or/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4600100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 4618100,
+     "name": "Summer Leisure",
+     "mesh": "SK_Ch004_OrS1_00",
+     "folder": "Or/S1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch004/GUI/Costume/S/T_ui_Thumb_4_4618100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Summer Leisure (Fancy)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 5,
+   "ch": "Ch005",
+   "name": "Tenya Iida",
+   "face": "https://ultrarumble.com/assets/Character/Ch005/GUI/FaceIcon/T_ui_com_cahraface_Ch005.png",
+   "skins": [
+    {
+     "code": 5000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch005_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch005/GUI/Costume/S/T_ui_Thumb_4_5000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 5000100,
+     "name": "Helmet Off",
+     "mesh": "SK_Ch005_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch005/GUI/Costume/S/T_ui_Thumb_4_5000100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Helmet Off (Villain Style)",
+      "Helmet Off (Heat)",
+      "Helmet Off (Combat)",
+      "Helmet Off (Fancy)",
+      "Helmet Off (Dangerous)"
+     ]
+    },
+    {
+     "code": 5004100,
+     "name": "Track Suit",
+     "mesh": "SK_Ch005_EqE1_00",
+     "folder": "Eq/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch005/GUI/Costume/S/T_ui_Thumb_4_5004100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Track Suit (Heat)"
+     ]
+    },
+    {
+     "code": 5300100,
+     "name": "Casual Style",
+     "mesh": "SK_Ch005_SpA1_00",
+     "folder": "Sp/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch005/GUI/Costume/S/T_ui_Thumb_4_5300100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Style (Villain Style)",
+      "Casual Style (Heat)",
+      "Casual Style (Combat)",
+      "Casual Style (Fancy)",
+      "Casual Style (Dangerous)"
+     ]
+    },
+    {
+     "code": 5301100,
+     "name": "Parallel World",
+     "mesh": "SK_Ch005_SpB1_00",
+     "folder": "Sp/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch005/GUI/Costume/S/T_ui_Thumb_4_5301100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Parallel World (Heat)",
+      "Parallel World (Combat)"
+     ]
+    },
+    {
+     "code": 5302100,
+     "name": "Kung Fu Outfit",
+     "mesh": "SK_Ch005_SpC1_00",
+     "folder": "Sp/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch005/GUI/Costume/S/T_ui_Thumb_4_5302100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Kung Fu Outfit (Villain Style)",
+      "Kung Fu Outfit (Heat)",
+      "Kung Fu Outfit (Combat)",
+      "Kung Fu Outfit (Fancy)",
+      "Kung Fu Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 5304100,
+     "name": "Festival Happi",
+     "mesh": "SK_Ch005_SpE1_00",
+     "folder": "Sp/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch005/GUI/Costume/S/T_ui_Thumb_4_5304100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Happi (Villain Style)",
+      "Festival Happi (Heat)",
+      "Festival Happi (Combat)",
+      "Festival Happi (Fancy)",
+      "Festival Happi (Dangerous)"
+     ]
+    },
+    {
+     "code": 5307100,
+     "name": "Volunteer Activities",
+     "mesh": "SK_Ch005_SpH1_00",
+     "folder": "Sp/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch005/GUI/Costume/S/T_ui_Thumb_4_5307100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Volunteer Activities (Black)",
+      "Volunteer Activities (Orange)",
+      "Volunteer Activities (Green)",
+      "Volunteer Activities (Pink)",
+      "Volunteer Activities (Sky Blue)"
+     ]
+    },
+    {
+     "code": 5308100,
+     "name": "Hero Fest 2019 ver.",
+     "mesh": "SK_Ch005_SpI1_00",
+     "folder": "Sp/I1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch005/GUI/Costume/S/T_ui_Thumb_4_5308100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Fest 2019 ver. (Villain Style)",
+      "Hero Fest 2019 ver. (Heat)",
+      "Hero Fest 2019 ver. (Combat)",
+      "Hero Fest 2019 ver. (Fancy)",
+      "Hero Fest 2019 ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 5601100,
+     "name": "Shinobi",
+     "mesh": "SK_Ch005_OrB1_00",
+     "folder": "Or/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch005/GUI/Costume/S/T_ui_Thumb_4_5601100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Shinobi (Villain Style)",
+      "Shinobi (Heat)",
+      "Shinobi (Combat)",
+      "Shinobi (Fancy)",
+      "Shinobi (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 6,
+   "ch": "Ch006",
+   "name": "Tsuyu Asui",
+   "face": "https://ultrarumble.com/assets/Character/Ch006/GUI/FaceIcon/T_ui_com_cahraface_Ch006.png",
+   "skins": [
+    {
+     "code": 6000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch006_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch006/GUI/Costume/S/T_ui_Thumb_4_6000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 6000100,
+     "name": "Open-Faced",
+     "mesh": "SK_Ch006_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch006/GUI/Costume/S/T_ui_Thumb_4_6000100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Open-Faced (Villain Style)",
+      "Open-Faced (Heat)",
+      "Open-Faced (Combat)",
+      "Open-Faced (Fancy)",
+      "Open-Faced (Dangerous)"
+     ]
+    },
+    {
+     "code": 6005100,
+     "name": "Creepy Mineta",
+     "mesh": "SK_Ch006_EqF1_00",
+     "folder": "Eq/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch006/GUI/Costume/S/T_ui_Thumb_4_6005100_S.png",
+     "rarity": "essr",
+     "colors": []
+    },
+    {
+     "code": 6200100,
+     "name": "U.A. Track Suit",
+     "mesh": "SK_Ch006_JsA1_00",
+     "folder": "Js/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch006/GUI/Costume/S/T_ui_Thumb_4_6200100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "U.A. Track Suit (Villain Style)",
+      "U.A. Track Suit (Heat)"
+     ]
+    },
+    {
+     "code": 6301100,
+     "name": "Parallel World",
+     "mesh": "SK_Ch006_SpB1_00",
+     "folder": "Sp/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch006/GUI/Costume/S/T_ui_Thumb_4_6301100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Parallel World (Villain Style)",
+      "Parallel World (Heat)",
+      "Parallel World (Combat)",
+      "Parallel World (Fancy)",
+      "Parallel World (Dangerous)"
+     ]
+    },
+    {
+     "code": 6302100,
+     "name": "Jiangshi Costume",
+     "mesh": "SK_Ch006_SpC1_00",
+     "folder": "Sp/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch006/GUI/Costume/S/T_ui_Thumb_4_6302100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Jiangshi Costume (Villain Style)",
+      "Jiangshi Costume (Heat)",
+      "Jiangshi Costume (Combat)",
+      "Jiangshi Costume (Fancy)",
+      "Jiangshi Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 6303100,
+     "name": "Festival Yukata",
+     "mesh": "SK_Ch006_SpD1_00",
+     "folder": "Sp/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch006/GUI/Costume/S/T_ui_Thumb_4_6303100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Yukata (Villain Style)",
+      "Festival Yukata (Heat)",
+      "Festival Yukata (Combat)",
+      "Festival Yukata (Fancy)",
+      "Festival Yukata (Dangerous)"
+     ]
+    },
+    {
+     "code": 6305100,
+     "name": "Christmas Santa Costume",
+     "mesh": "SK_Ch006_SpF1_00",
+     "folder": "Sp/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch006/GUI/Costume/S/T_ui_Thumb_4_6305100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Christmas Santa Costume (Villain Style)",
+      "Christmas Santa Costume (Heat)",
+      "Christmas Santa Costume (Combat)",
+      "Christmas Santa Costume (Fancy)",
+      "Christmas Santa Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 6308100,
+     "name": "Hero Fest 2019 ver.",
+     "mesh": "SK_Ch006_SpI1_00",
+     "folder": "Sp/I1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch006/GUI/Costume/S/T_ui_Thumb_4_6308100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Fest 2019 ver. (Villain Style)",
+      "Hero Fest 2019 ver. (Heat)",
+      "Hero Fest 2019 ver. (Combat)",
+      "Hero Fest 2019 ver. (Fancy)",
+      "Hero Fest 2019 ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 6400100,
+     "name": "U.A. Summer Uniform",
+     "mesh": "SK_Ch006_UsA1_00",
+     "folder": "Us/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch006/GUI/Costume/S/T_ui_Thumb_4_6400100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "U.A. Summer Uniform (Fancy)"
+     ]
+    },
+    {
+     "code": 6402100,
+     "name": "Old Uniform",
+     "mesh": "SK_Ch006_UsC1_00",
+     "folder": "Us/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch006/GUI/Costume/S/T_ui_Thumb_4_6402100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Old Uniform (Villain Style)",
+      "Old Uniform (Heat)",
+      "Old Uniform (Combat)",
+      "Old Uniform (Fancy)",
+      "Old Uniform (Dangerous)"
+     ]
+    },
+    {
+     "code": 6601100,
+     "name": "Kunoichi",
+     "mesh": "SK_Ch006_OrB1_00",
+     "folder": "Or/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch006/GUI/Costume/S/T_ui_Thumb_4_6601100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Kunoichi (Villain Style)",
+      "Kunoichi (Heat)",
+      "Kunoichi (Combat)",
+      "Kunoichi (Fancy)",
+      "Kunoichi (Dangerous)"
+     ]
+    },
+    {
+     "code": 6608100,
+     "name": "Superstar Idol",
+     "mesh": "SK_Ch006_OrI1_00",
+     "folder": "Or/I1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch006/GUI/Costume/S/T_ui_Thumb_4_6608100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Superstar Idol (Viola)",
+      "Superstar Idol (Scarlet)",
+      "Superstar Idol (Apricot)",
+      "Superstar Idol (Mimosa)",
+      "Superstar Idol (Ranunculus)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 7,
+   "ch": "Ch007",
+   "name": "Denki Kaminari",
+   "face": "https://ultrarumble.com/assets/Character/Ch007/GUI/FaceIcon/T_ui_com_cahraface_Ch007.png",
+   "skins": [
+    {
+     "code": 7000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch007_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch007/GUI/Costume/S/T_ui_Thumb_4_7000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 7000100,
+     "name": "Glasses Off",
+     "mesh": "SK_Ch007_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch007/GUI/Costume/S/T_ui_Thumb_4_7000100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Glasses Off (Villain Style)",
+      "Glasses Off (Heat)",
+      "Glasses Off (Combat)",
+      "Glasses Off (Fancy)",
+      "Glasses Off (Dangerous)"
+     ]
+    },
+    {
+     "code": 7003100,
+     "name": "Undefeatable",
+     "mesh": "SK_Ch007_EqD1_00",
+     "folder": "Eq/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch007/GUI/Costume/S/T_ui_Thumb_4_7003100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Undefeatable (Villain Style)",
+      "Undefeatable (Heat)",
+      "Undefeatable (Combat)",
+      "Undefeatable (Fancy)",
+      "Undefeatable (Dangerous)"
+     ]
+    },
+    {
+     "code": 7300100,
+     "name": "Casual Style",
+     "mesh": "SK_Ch007_SpA1_00",
+     "folder": "Sp/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch007/GUI/Costume/S/T_ui_Thumb_4_7300100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Style (Villain Style)",
+      "Casual Style (Heat)",
+      "Casual Style (Combat)",
+      "Casual Style (Fancy)",
+      "Casual Style (Dangerous)"
+     ]
+    },
+    {
+     "code": 7301100,
+     "name": "Parallel World",
+     "mesh": "SK_Ch007_SpB1_00",
+     "folder": "Sp/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch007/GUI/Costume/S/T_ui_Thumb_4_7301100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Parallel World (Villain Style)",
+      "Parallel World (Heat)",
+      "Parallel World (Combat)",
+      "Parallel World (Fancy)",
+      "Parallel World (Dangerous)"
+     ]
+    },
+    {
+     "code": 7302100,
+     "name": "Kung Fu Outfit",
+     "mesh": "SK_Ch007_SpC1_00",
+     "folder": "Sp/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch007/GUI/Costume/S/T_ui_Thumb_4_7302100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Kung Fu Outfit (Villain Style)",
+      "Kung Fu Outfit (Heat)",
+      "Kung Fu Outfit (Combat)",
+      "Kung Fu Outfit (Fancy)",
+      "Kung Fu Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 7400100,
+     "name": "U.A. Summer Uniform",
+     "mesh": "SK_Ch007_UsA1_00",
+     "folder": "Us/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch007/GUI/Costume/S/T_ui_Thumb_4_7400100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "U.A. Summer Uniform (Villain Style)",
+      "U.A. Summer Uniform (Heat)"
+     ]
+    },
+    {
+     "code": 7603100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch007_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch007/GUI/Costume/S/T_ui_Thumb_4_7603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 7604100,
+     "name": "Armor of Holy Light",
+     "mesh": "SK_Ch007_OrE1_00",
+     "folder": "Or/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch007/GUI/Costume/S/T_ui_Thumb_4_7604100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Armor of Holy Light (Villain Style)",
+      "Armor of Holy Light (Heat)",
+      "Armor of Holy Light (Combat)",
+      "Armor of Holy Light (Fancy)",
+      "Armor of Holy Light (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 8,
+   "ch": "Ch008",
+   "name": "Eijiro Kirishima",
+   "face": "https://ultrarumble.com/assets/Character/Ch008/GUI/FaceIcon/T_ui_com_cahraface_Ch008.png",
+   "skins": [
+    {
+     "code": 8000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch008_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch008/GUI/Costume/S/T_ui_Thumb_4_8000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 8002100,
+     "name": "Mask Off Alpha ver.",
+     "mesh": "SK_Ch008_EqC1_00",
+     "folder": "Eq/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch008/GUI/Costume/S/T_ui_Thumb_4_8002100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Mask Off Alpha ver. (Villain Style)",
+      "Mask Off Alpha ver. (Heat)",
+      "Mask Off Alpha ver. (Combat)",
+      "Mask Off Alpha ver. (Fancy)",
+      "Mask Off Alpha ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 8003100,
+     "name": "Undefeatable",
+     "mesh": "SK_Ch008_EqD1_00",
+     "folder": "Eq/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch008/GUI/Costume/S/T_ui_Thumb_4_8003100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Undefeatable (Villain Style)",
+      "Undefeatable (Heat)",
+      "Undefeatable (Combat)",
+      "Undefeatable (Fancy)",
+      "Undefeatable (Dangerous)"
+     ]
+    },
+    {
+     "code": 8004100,
+     "name": "Unbreakable",
+     "mesh": "SK_Ch008_EqE1_00",
+     "folder": "Eq/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch008/GUI/Costume/S/T_ui_Thumb_4_8004100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Unbreakable (Villain Style)",
+      "Unbreakable (Heat)",
+      "Unbreakable (Combat)",
+      "Unbreakable (Fancy)",
+      "Unbreakable (Dangerous)"
+     ]
+    },
+    {
+     "code": 8300100,
+     "name": "Casual Style",
+     "mesh": "SK_Ch008_SpA1_00",
+     "folder": "Sp/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch008/GUI/Costume/S/T_ui_Thumb_4_8300100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Style (Villain Style)",
+      "Casual Style (Heat)",
+      "Casual Style (Combat)",
+      "Casual Style (Fancy)",
+      "Casual Style (Dangerous)"
+     ]
+    },
+    {
+     "code": 8301100,
+     "name": "Parallel World",
+     "mesh": "SK_Ch008_SpB1_00",
+     "folder": "Sp/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch008/GUI/Costume/S/T_ui_Thumb_4_8301100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Parallel World (Villain Style)",
+      "Parallel World (Heat)",
+      "Parallel World (Combat)",
+      "Parallel World (Fancy)",
+      "Parallel World (Dangerous)"
+     ]
+    },
+    {
+     "code": 8302100,
+     "name": "Kung Fu Outfit",
+     "mesh": "SK_Ch008_SpC1_00",
+     "folder": "Sp/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch008/GUI/Costume/S/T_ui_Thumb_4_8302100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Kung Fu Outfit (Villain Style)",
+      "Kung Fu Outfit (Heat)",
+      "Kung Fu Outfit (Combat)",
+      "Kung Fu Outfit (Fancy)",
+      "Kung Fu Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 8304100,
+     "name": "Festival Happi",
+     "mesh": "SK_Ch008_SpE1_00",
+     "folder": "Sp/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch008/GUI/Costume/S/T_ui_Thumb_4_8304100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Happi (Villain Style)",
+      "Festival Happi (Heat)",
+      "Festival Happi (Combat)",
+      "Festival Happi (Fancy)",
+      "Festival Happi (Dangerous)"
+     ]
+    },
+    {
+     "code": 8400100,
+     "name": "U.A. Summer Uniform",
+     "mesh": "SK_Ch008_UsA1_00",
+     "folder": "Us/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch008/GUI/Costume/S/T_ui_Thumb_4_8400100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "U.A. Summer Uniform (Villain Style)",
+      "U.A. Summer Uniform (Heat)",
+      "U.A. Summer Uniform (Fancy)",
+      "U.A. Summer Uniform (Dangerous)"
+     ]
+    },
+    {
+     "code": 8402100,
+     "name": "Old Uniform",
+     "mesh": "SK_Ch008_UsC1_00",
+     "folder": "Us/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch008/GUI/Costume/S/T_ui_Thumb_4_8402100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Old Uniform (Villain Style)",
+      "Old Uniform (Heat)",
+      "Old Uniform (Combat)",
+      "Old Uniform (Fancy)",
+      "Old Uniform (Dangerous)"
+     ]
+    },
+    {
+     "code": 8601100,
+     "name": "Shinobi",
+     "mesh": "SK_Ch008_OrB1_00",
+     "folder": "Or/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch008/GUI/Costume/S/T_ui_Thumb_4_8601100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Shinobi (Villain Style)",
+      "Shinobi (Heat)",
+      "Shinobi (Combat)",
+      "Shinobi (Fancy)",
+      "Shinobi (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 9,
+   "ch": "Ch009",
+   "name": "Kyoka Jiro",
+   "face": "https://ultrarumble.com/assets/Character/Ch009/GUI/FaceIcon/T_ui_com_cahraface_Ch009.png",
+   "skins": [
+    {
+     "code": 9000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch009_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch009/GUI/Costume/S/T_ui_Thumb_4_9000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)"
+     ]
+    },
+    {
+     "code": 9302100,
+     "name": "Kung Fu Outfit",
+     "mesh": "SK_Ch009_SpC1_00",
+     "folder": "Sp/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch009/GUI/Costume/S/T_ui_Thumb_4_9302100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Kung Fu Outfit (Villain Style)",
+      "Kung Fu Outfit (Heat)",
+      "Kung Fu Outfit (Combat)",
+      "Kung Fu Outfit (Fancy)",
+      "Kung Fu Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 9305100,
+     "name": "Christmas Santa Costume",
+     "mesh": "SK_Ch009_SpF1_00",
+     "folder": "Sp/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch009/GUI/Costume/S/T_ui_Thumb_4_9305100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Christmas Santa Costume (Villain Style)",
+      "Christmas Santa Costume (Heat)",
+      "Christmas Santa Costume (Combat)",
+      "Christmas Santa Costume (Fancy)",
+      "Christmas Santa Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 9603100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch009_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch009/GUI/Costume/S/T_ui_Thumb_4_9603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 10,
+   "ch": "Ch010",
+   "name": "Momo Yaoyorozu",
+   "face": "https://ultrarumble.com/assets/Character/Ch010/GUI/FaceIcon/T_ui_com_cahraface_Ch010.png",
+   "skins": [
+    {
+     "code": 10000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch010_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch010/GUI/Costume/S/T_ui_Thumb_4_10000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 10100100,
+     "name": "Casual Wear",
+     "mesh": "SK_Ch010_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch010/GUI/Costume/S/T_ui_Thumb_4_10100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Wear (Villain Style)",
+      "Casual Wear (Heat)",
+      "Casual Wear (Combat)",
+      "Casual Wear (Fancy)",
+      "Casual Wear (Dangerous)"
+     ]
+    },
+    {
+     "code": 10301100,
+     "name": "Parallel World",
+     "mesh": "SK_Ch010_SpB1_00",
+     "folder": "Sp/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch010/GUI/Costume/S/T_ui_Thumb_4_10301100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Parallel World (Villain Style)",
+      "Parallel World (Heat)",
+      "Parallel World (Combat)",
+      "Parallel World (Fancy)",
+      "Parallel World (Dangerous)"
+     ]
+    },
+    {
+     "code": 10302100,
+     "name": "Quipao",
+     "mesh": "SK_Ch010_SpC1_00",
+     "folder": "Sp/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch010/GUI/Costume/S/T_ui_Thumb_4_10302100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Quipao (Villain Style)",
+      "Quipao (Heat)",
+      "Quipao (Combat)",
+      "Quipao (Fancy)",
+      "Quipao (Dangerous)"
+     ]
+    },
+    {
+     "code": 10303100,
+     "name": "Festival Yukata",
+     "mesh": "SK_Ch010_SpD1_00",
+     "folder": "Sp/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch010/GUI/Costume/S/T_ui_Thumb_4_10303100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Yukata (Villain Style)",
+      "Festival Yukata (Heat)",
+      "Festival Yukata (Combat)",
+      "Festival Yukata (Fancy)",
+      "Festival Yukata (Dangerous)"
+     ]
+    },
+    {
+     "code": 10305100,
+     "name": "Christmas Santa Costume",
+     "mesh": "SK_Ch010_SpF1_00",
+     "folder": "Sp/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch010/GUI/Costume/S/T_ui_Thumb_4_10305100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Christmas Santa Costume (Villain Style)",
+      "Christmas Santa Costume (Heat)",
+      "Christmas Santa Costume (Combat)",
+      "Christmas Santa Costume (Fancy)",
+      "Christmas Santa Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 10400100,
+     "name": "U.A. Summer Uniform",
+     "mesh": "SK_Ch010_UsA1_00",
+     "folder": "Us/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch010/GUI/Costume/S/T_ui_Thumb_4_10400100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "U.A. Summer Uniform (Villain Style)",
+      "U.A. Summer Uniform (Dangerous)"
+     ]
+    },
+    {
+     "code": 10601100,
+     "name": "Kunoichi",
+     "mesh": "SK_Ch010_OrB1_00",
+     "folder": "Or/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch010/GUI/Costume/S/T_ui_Thumb_4_10601100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Kunoichi (Villain Style)",
+      "Kunoichi (Heat)",
+      "Kunoichi (Combat)",
+      "Kunoichi (Fancy)",
+      "Kunoichi (Dangerous)"
+     ]
+    },
+    {
+     "code": 10608100,
+     "name": "Superstar Idol",
+     "mesh": "SK_Ch010_OrI1_00",
+     "folder": "Or/I1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch010/GUI/Costume/S/T_ui_Thumb_4_10608100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Superstar Idol (Viola)",
+      "Superstar Idol (Scarlet)",
+      "Superstar Idol (Apricot)",
+      "Superstar Idol (Mimosa)",
+      "Superstar Idol (Ranunculus)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 11,
+   "ch": "Ch011",
+   "name": "Fumikage Tokoyami",
+   "face": "https://ultrarumble.com/assets/Character/Ch011/GUI/FaceIcon/T_ui_com_cahraface_Ch011.png",
+   "skins": [
+    {
+     "code": 11000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch011_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch011/GUI/Costume/S/T_ui_Thumb_4_11000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)"
+     ]
+    },
+    {
+     "code": 11100100,
+     "name": "Casual Style",
+     "mesh": "SK_Ch011_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch011/GUI/Costume/S/T_ui_Thumb_4_11100100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Casual Style (Villain Style)",
+      "Casual Style (Heat)",
+      "Casual Style (Combat)",
+      "Casual Style (Fancy)",
+      "Casual Style (Dangerous)"
+     ]
+    },
+    {
+     "code": 11601100,
+     "name": "Shinobi",
+     "mesh": "SK_Ch011_OrB1_00",
+     "folder": "Or/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch011/GUI/Costume/S/T_ui_Thumb_4_11601100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Shinobi (Villain Style)",
+      "Shinobi (Heat)",
+      "Shinobi (Combat)",
+      "Shinobi (Fancy)",
+      "Shinobi (Dangerous)"
+     ]
+    },
+    {
+     "code": 11603100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch011_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch011/GUI/Costume/S/T_ui_Thumb_4_11603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 11604100,
+     "name": "Armor of the Abyss",
+     "mesh": "SK_Ch011_OrE1_00",
+     "folder": "Or/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch011/GUI/Costume/S/T_ui_Thumb_4_11604100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Armor of the Abyss (Villain Style)",
+      "Armor of the Abyss (Heat)",
+      "Armor of the Abyss (Combat)",
+      "Armor of the Abyss (Fancy)",
+      "Armor of the Abyss (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 12,
+   "ch": "Ch012",
+   "name": "All Might",
+   "face": "https://ultrarumble.com/assets/Character/Ch012/GUI/FaceIcon/T_ui_com_cahraface_Ch012.png",
+   "skins": [
+    {
+     "code": 12000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch012_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch012/GUI/Costume/S/T_ui_Thumb_4_12000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 12004100,
+     "name": "Support Item",
+     "mesh": "SK_Ch012_EqE1_00",
+     "folder": "Eq/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch012/GUI/Costume/S/T_ui_Thumb_4_12004100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Support Item (Villain Style)",
+      "Support Item (Heat)",
+      "Support Item (Combat)",
+      "Support Item (Fancy)",
+      "Support Item (Dangerous)"
+     ]
+    },
+    {
+     "code": 12100100,
+     "name": "Day Off",
+     "mesh": "SK_Ch012_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch012/GUI/Costume/S/T_ui_Thumb_4_12100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Day Off (Villain Style)",
+      "Day Off (Heat)",
+      "Day Off (Combat)",
+      "Day Off (Fancy)",
+      "Day Off (Dangerous)"
+     ]
+    },
+    {
+     "code": 12101100,
+     "name": "Striped Suit",
+     "mesh": "SK_Ch012_FmB1_00",
+     "folder": "Fm/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch012/GUI/Costume/S/T_ui_Thumb_4_12101100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Striped Suit (Villain Style)",
+      "Striped Suit (Heat)",
+      "Striped Suit (Combat)",
+      "Striped Suit (Fancy)"
+     ]
+    },
+    {
+     "code": 12102100,
+     "name": "Undefeatable",
+     "mesh": "SK_Ch012_FmC1_00",
+     "folder": "Fm/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch012/GUI/Costume/S/T_ui_Thumb_4_12102100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Undefeatable (Villain Style)",
+      "Undefeatable (Heat)",
+      "Undefeatable (Combat)",
+      "Undefeatable (Fancy)",
+      "Undefeatable (Dangerous)"
+     ]
+    },
+    {
+     "code": 12103100,
+     "name": "Party Suit",
+     "mesh": "SK_Ch012_FmD1_00",
+     "folder": "Fm/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch012/GUI/Costume/S/T_ui_Thumb_4_12103100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Party Suit (Villain Style)",
+      "Party Suit (Heat)",
+      "Party Suit (Fancy)",
+      "Party Suit (Dangerous)"
+     ]
+    },
+    {
+     "code": 12304100,
+     "name": "Festival Happi",
+     "mesh": "SK_Ch012_SpE1_00",
+     "folder": "Sp/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch012/GUI/Costume/S/T_ui_Thumb_4_12304100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Happi (Villain Style)",
+      "Festival Happi (Heat)",
+      "Festival Happi (Combat)",
+      "Festival Happi (Fancy)",
+      "Festival Happi (Dangerous)"
+     ]
+    },
+    {
+     "code": 12305100,
+     "name": "Christmas Santa Costume",
+     "mesh": "SK_Ch012_SpF1_00",
+     "folder": "Sp/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch012/GUI/Costume/S/T_ui_Thumb_4_12305100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Christmas Santa Costume (Villain Style)",
+      "Christmas Santa Costume (Heat)",
+      "Christmas Santa Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 12312100,
+     "name": "100 Million Copies Commemorative Costume",
+     "mesh": "SK_Ch012_SpM1_00",
+     "folder": "Sp/M1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch012/GUI/Costume/S/T_ui_Thumb_4_12312100_S.png",
+     "rarity": "essr",
+     "colors": []
+    },
+    {
+     "code": 12602100,
+     "name": "Unyielding Commander",
+     "mesh": "SK_Ch012_OrC1_00",
+     "folder": "Or/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch012/GUI/Costume/S/T_ui_Thumb_4_12602100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Unyielding Commander (Villain Style)",
+      "Unyielding Commander (Heat)",
+      "Unyielding Commander (Combat)",
+      "Unyielding Commander (Fancy)",
+      "Unyielding Commander (Dangerous)"
+     ]
+    },
+    {
+     "code": 12603100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch012_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch012/GUI/Costume/S/T_ui_Thumb_4_12603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 12611100,
+     "name": "Leather Style",
+     "mesh": "SK_Ch012_OrL1_00",
+     "folder": "Or/L1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch012/GUI/Costume/S/T_ui_Thumb_4_12611100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Leather Style (Villain Style)",
+      "Leather Style (Heat)",
+      "Leather Style (Combat)"
+     ]
+    },
+    {
+     "code": 12619100,
+     "name": "Playing Cards - Diamonds",
+     "mesh": "SK_Ch012_OrT1_00",
+     "folder": "Or/T1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch012/GUI/Costume/S/T_ui_Thumb_4_12619100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Playing Cards - Diamonds (Twilight)",
+      "Playing Cards - Diamonds (Burning)",
+      "Playing Cards - Diamonds (Maple)",
+      "Playing Cards - Diamonds (Marine)",
+      "Playing Cards - Diamonds (Lemongrass)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 13,
+   "ch": "Ch013",
+   "name": "Shota Aizawa",
+   "face": "https://ultrarumble.com/assets/Character/Ch013/GUI/FaceIcon/T_ui_com_cahraface_Ch013.png",
+   "skins": [
+    {
+     "code": 13000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch013_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch013/GUI/Costume/S/T_ui_Thumb_4_13000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 13001100,
+     "name": "All Back",
+     "mesh": "SK_Ch013_EqB1_00",
+     "folder": "Eq/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch013/GUI/Costume/S/T_ui_Thumb_4_13001100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "All Back (Villain Style)",
+      "All Back (Heat)",
+      "All Back (Combat)",
+      "All Back (Fancy)",
+      "All Back (Dangerous)"
+     ]
+    },
+    {
+     "code": 13002100,
+     "name": "Hero Costume (Bandaged ver.)",
+     "mesh": "SK_Ch013_EqC1_00",
+     "folder": "Eq/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch013/GUI/Costume/S/T_ui_Thumb_4_13002100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Hero Costume (Bandaged ver.) (Heat)",
+      "Hero Costume (Bandaged ver.) (Fancy)"
+     ]
+    },
+    {
+     "code": 13003100,
+     "name": "Undefeatable",
+     "mesh": "SK_Ch013_EqD1_00",
+     "folder": "Eq/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch013/GUI/Costume/S/T_ui_Thumb_4_13003100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Undefeatable (Villain Style)",
+      "Undefeatable (Heat)",
+      "Undefeatable (Combat)",
+      "Undefeatable (Fancy)",
+      "Undefeatable (Dangerous)"
+     ]
+    },
+    {
+     "code": 13100100,
+     "name": "Home Visit Suit",
+     "mesh": "SK_Ch013_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch013/GUI/Costume/S/T_ui_Thumb_4_13100100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Home Visit Suit (Villain Style)",
+      "Home Visit Suit (Heat)",
+      "Home Visit Suit (Combat)",
+      "Home Visit Suit (Dangerous)"
+     ]
+    },
+    {
+     "code": 13300100,
+     "name": "Casual Style",
+     "mesh": "SK_Ch013_SpA1_00",
+     "folder": "Sp/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch013/GUI/Costume/S/T_ui_Thumb_4_13300100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Style (Villain Style)",
+      "Casual Style (Heat)",
+      "Casual Style (Combat)",
+      "Casual Style (Fancy)",
+      "Casual Style (Dangerous)"
+     ]
+    },
+    {
+     "code": 13302100,
+     "name": "Kung Fu Outfit",
+     "mesh": "SK_Ch013_SpC1_00",
+     "folder": "Sp/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch013/GUI/Costume/S/T_ui_Thumb_4_13302100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Kung Fu Outfit (Villain Style)",
+      "Kung Fu Outfit (Heat)",
+      "Kung Fu Outfit (Combat)",
+      "Kung Fu Outfit (Fancy)",
+      "Kung Fu Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 13304100,
+     "name": "Festival Outfit",
+     "mesh": "SK_Ch013_SpE1_00",
+     "folder": "Sp/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch013/GUI/Costume/S/T_ui_Thumb_4_13304100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Outfit (Villain Style)",
+      "Festival Outfit (Heat)",
+      "Festival Outfit (Combat)",
+      "Festival Outfit (Fancy)",
+      "Festival Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 13305100,
+     "name": "Christmas Santa Costume",
+     "mesh": "SK_Ch013_SpF1_00",
+     "folder": "Sp/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch013/GUI/Costume/S/T_ui_Thumb_4_13305100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Christmas Santa Costume (Villain Style)",
+      "Christmas Santa Costume (Heat)",
+      "Christmas Santa Costume (Combat)"
+     ]
+    },
+    {
+     "code": 13602100,
+     "name": "Silent Warlord",
+     "mesh": "SK_Ch013_OrC1_00",
+     "folder": "Or/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch013/GUI/Costume/S/T_ui_Thumb_4_13602100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Silent Warlord (Villain Style)",
+      "Silent Warlord (Heat)",
+      "Silent Warlord (Combat)",
+      "Silent Warlord (Fancy)",
+      "Silent Warlord (Dangerous)"
+     ]
+    },
+    {
+     "code": 13603100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch013_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch013/GUI/Costume/S/T_ui_Thumb_4_13603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 13605100,
+     "name": "Party Outfit",
+     "mesh": "SK_Ch013_OrF1_00",
+     "folder": "Or/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch013/GUI/Costume/S/T_ui_Thumb_4_13605100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Party Outfit (Villain Style)",
+      "Party Outfit (Combat)",
+      "Party Outfit (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 15,
+   "ch": "Ch015",
+   "name": "Tomura Shigaraki",
+   "face": "https://ultrarumble.com/assets/Character/Ch015/GUI/FaceIcon/T_ui_com_cahraface_Ch015.png",
+   "skins": [
+    {
+     "code": 15000000,
+     "name": "Villain Costume",
+     "mesh": "SK_Ch015_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch015/GUI/Costume/S/T_ui_Thumb_4_15000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Villain Costume (Hero Style)",
+      "Villain Costume (Heat)",
+      "Villain Costume (Combat)",
+      "Villain Costume (Fancy)",
+      "Villain Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 15000100,
+     "name": "Villain Suit",
+     "mesh": "SK_Ch015_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch015/GUI/Costume/S/T_ui_Thumb_4_15000100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Villain Suit (Hero Style)",
+      "Villain Suit (Heat)",
+      "Villain Suit (Combat)",
+      "Villain Suit (Fancy)",
+      "Villain Suit (Dangerous)"
+     ]
+    },
+    {
+     "code": 15001100,
+     "name": "Villain Coat",
+     "mesh": "SK_Ch015_EqB1_00",
+     "folder": "Eq/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch015/GUI/Costume/S/T_ui_Thumb_4_15001100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Villain Coat (Hero Style)",
+      "Villain Coat (Combat)"
+     ]
+    },
+    {
+     "code": 15004100,
+     "name": "League of Villains Suit",
+     "mesh": "SK_Ch015_EqE1_00",
+     "folder": "Eq/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch015/GUI/Costume/S/T_ui_Thumb_4_15004100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "League of Villains Suit (Hero Style)",
+      "League of Villains Suit (Heat)",
+      "League of Villains Suit (Combat)",
+      "League of Villains Suit (Fancy)",
+      "League of Villains Suit (Dangerous)"
+     ]
+    },
+    {
+     "code": 15005100,
+     "name": "Awakened",
+     "mesh": "SK_Ch015_EqF1_00",
+     "folder": "Eq/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch015/GUI/Costume/S/T_ui_Thumb_4_15005100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Awakened (Hero Style)",
+      "Awakened (Heat)",
+      "Awakened (Combat)",
+      "Awakened (Fancy)",
+      "Awakened (Dangerous)"
+     ]
+    },
+    {
+     "code": 15006100,
+     "name": "Transcend",
+     "mesh": "SK_Ch015_EqG1_00",
+     "folder": "Eq/G1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch015/GUI/Costume/S/T_ui_Thumb_4_15006100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Transcend (Hero Style)",
+      "Transcend (Heat)",
+      "Transcend (Combat)",
+      "Transcend (Fancy)",
+      "Transcend (Dangerous)"
+     ]
+    },
+    {
+     "code": 15101100,
+     "name": "Disguise: Long Coat",
+     "mesh": "SK_Ch015_FmB1_00",
+     "folder": "Fm/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch015/GUI/Costume/S/T_ui_Thumb_4_15101100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Disguise: Long Coat (Hero Style)",
+      "Disguise: Long Coat (Heat)",
+      "Disguise: Long Coat (Combat)",
+      "Disguise: Long Coat (Fancy)",
+      "Disguise: Long Coat (Dangerous)"
+     ]
+    },
+    {
+     "code": 15102100,
+     "name": "In Plain Sight",
+     "mesh": "SK_Ch015_FmC1_00",
+     "folder": "Fm/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch015/GUI/Costume/S/T_ui_Thumb_4_15102100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "In Plain Sight (Hero Style)",
+      "In Plain Sight (Heat)",
+      "In Plain Sight (Combat)",
+      "In Plain Sight (Dangerous)"
+     ]
+    },
+    {
+     "code": 15603100,
+     "name": "Cyberpunk",
+     "mesh": "SK_Ch015_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch015/GUI/Costume/S/T_ui_Thumb_4_15603100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Cyberpunk (Hero Style)",
+      "Cyberpunk (Heat)",
+      "Cyberpunk (Combat)"
+     ]
+    },
+    {
+     "code": 15604100,
+     "name": "Evil Knight",
+     "mesh": "SK_Ch015_OrE1_00",
+     "folder": "Or/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch015/GUI/Costume/S/T_ui_Thumb_4_15604100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Evil Knight (Hero Style)",
+      "Evil Knight (Heat)",
+      "Evil Knight (Combat)",
+      "Evil Knight (Fancy)",
+      "Evil Knight (Dangerous)"
+     ]
+    },
+    {
+     "code": 15614100,
+     "name": "Scorching Sands",
+     "mesh": "SK_Ch015_OrO1_00",
+     "folder": "Or/O1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch015/GUI/Costume/S/T_ui_Thumb_4_15614100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Scorching Sands (Hero Style)",
+      "Scorching Sands (Heat)",
+      "Scorching Sands (Combat)",
+      "Scorching Sands (Fancy)",
+      "Scorching Sands (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 16,
+   "ch": "Ch016",
+   "name": "All For One",
+   "face": "https://ultrarumble.com/assets/Character/Ch016/GUI/FaceIcon/T_ui_com_cahraface_Ch016.png",
+   "skins": [
+    {
+     "code": 16000000,
+     "name": "Villain Costume",
+     "mesh": "SK_Ch016_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch016/GUI/Costume/S/T_ui_Thumb_4_16000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Villain Costume (Hero Style)",
+      "Villain Costume (Heat)",
+      "Villain Costume (Fancy)",
+      "Villain Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 16000100,
+     "name": "Mask Off",
+     "mesh": "SK_Ch016_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch016/GUI/Costume/S/T_ui_Thumb_4_16000100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Mask Off (Hero Style)",
+      "Mask Off (Heat)",
+      "Mask Off (Combat)"
+     ]
+    },
+    {
+     "code": 16100100,
+     "name": "Prison Escape",
+     "mesh": "SK_Ch016_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch016/GUI/Costume/S/T_ui_Thumb_4_16100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Prison Escape (Hero Style)",
+      "Prison Escape (Heat)",
+      "Prison Escape (Combat)",
+      "Prison Escape (Fancy)",
+      "Prison Escape (Dangerous)"
+     ]
+    },
+    {
+     "code": 16101100,
+     "name": "Villain Costume Mask β ver.",
+     "mesh": "SK_Ch016_FmB1_00",
+     "folder": "Fm/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch016/GUI/Costume/S/T_ui_Thumb_4_16101100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Villain Costume Mask β ver. (Hero Style)",
+      "Villain Costume Mask β ver. (Heat)",
+      "Villain Costume Mask β ver. (Combat)",
+      "Villain Costume Mask β ver. (Fancy)",
+      "Villain Costume Mask β ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 16603100,
+     "name": "Cyberpunk",
+     "mesh": "SK_Ch016_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch016/GUI/Costume/S/T_ui_Thumb_4_16603100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Cyberpunk (Hero Style)",
+      "Cyberpunk (Heat)",
+      "Cyberpunk (Combat)",
+      "Cyberpunk (Dangerous)"
+     ]
+    },
+    {
+     "code": 16604100,
+     "name": "Knight of All Evil",
+     "mesh": "SK_Ch016_OrE1_00",
+     "folder": "Or/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch016/GUI/Costume/S/T_ui_Thumb_4_16604100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Knight of All Evil (Hero Style)",
+      "Knight of All Evil (Heat)",
+      "Knight of All Evil (Combat)",
+      "Knight of All Evil (Fancy)",
+      "Knight of All Evil (Dangerous)"
+     ]
+    },
+    {
+     "code": 16614100,
+     "name": "Scorching Sands",
+     "mesh": "SK_Ch016_OrO1_00",
+     "folder": "Or/O1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch016/GUI/Costume/S/T_ui_Thumb_4_16614100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Scorching Sands (Hero Style)",
+      "Scorching Sands (Heat)",
+      "Scorching Sands (Combat)",
+      "Scorching Sands (Fancy)",
+      "Scorching Sands (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 17,
+   "ch": "Ch017",
+   "name": "Dabi",
+   "face": "https://ultrarumble.com/assets/Character/Ch017/GUI/FaceIcon/T_ui_com_cahraface_Ch017.png",
+   "skins": [
+    {
+     "code": 17000000,
+     "name": "Villain Costume",
+     "mesh": "SK_Ch017_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch017/GUI/Costume/S/T_ui_Thumb_4_17000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Villain Costume (Hero Style)",
+      "Villain Costume (Heat)",
+      "Villain Costume (Combat)",
+      "Villain Costume (Fancy)",
+      "Villain Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 17000100,
+     "name": "Villain Costume Alpha ver.",
+     "mesh": "SK_Ch017_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch017/GUI/Costume/S/T_ui_Thumb_4_17000100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Villain Costume Alpha ver. (Hero Style)",
+      "Villain Costume Alpha ver. (Heat)",
+      "Villain Costume Alpha ver. (Combat)",
+      "Villain Costume Alpha ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 17001100,
+     "name": "Villain Costume (White Hair ver.)",
+     "mesh": "SK_Ch017_EqB1_00",
+     "folder": "Eq/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch017/GUI/Costume/S/T_ui_Thumb_4_17001100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Villain Costume (White Hair ver.) (Hero Style)",
+      "Villain Costume (White Hair ver.) (Heat)",
+      "Villain Costume (White Hair ver.) (Combat)",
+      "Villain Costume (White Hair ver.) (Fancy)",
+      "Villain Costume (White Hair ver.) (Dangerous)"
+     ]
+    },
+    {
+     "code": 17004100,
+     "name": "League of Villains Suit",
+     "mesh": "SK_Ch017_EqE1_00",
+     "folder": "Eq/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch017/GUI/Costume/S/T_ui_Thumb_4_17004100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "League of Villains Suit (Hero Style)",
+      "League of Villains Suit (Combat)",
+      "League of Villains Suit (Fancy)"
+     ]
+    },
+    {
+     "code": 17100100,
+     "name": "Formal Suit",
+     "mesh": "SK_Ch017_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch017/GUI/Costume/S/T_ui_Thumb_4_17100100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Formal Suit (Hero Style)",
+      "Formal Suit (Combat)"
+     ]
+    },
+    {
+     "code": 17101100,
+     "name": "Disguise: Hoodie",
+     "mesh": "SK_Ch017_FmB1_00",
+     "folder": "Fm/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch017/GUI/Costume/S/T_ui_Thumb_4_17101100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Disguise: Hoodie (Hero Style)",
+      "Disguise: Hoodie (Heat)",
+      "Disguise: Hoodie (Combat)",
+      "Disguise: Hoodie (Fancy)",
+      "Disguise: Hoodie (Dangerous)"
+     ]
+    },
+    {
+     "code": 17603100,
+     "name": "Cyberpunk",
+     "mesh": "SK_Ch017_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch017/GUI/Costume/S/T_ui_Thumb_4_17603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyberpunk (Hero Style)",
+      "Cyberpunk (Heat)",
+      "Cyberpunk (Combat)",
+      "Cyberpunk (Fancy)",
+      "Cyberpunk (Dangerous)"
+     ]
+    },
+    {
+     "code": 17604100,
+     "name": "Avenging Assassin",
+     "mesh": "SK_Ch017_OrE1_00",
+     "folder": "Or/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch017/GUI/Costume/S/T_ui_Thumb_4_17604100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Avenging Assassin (Hero Style)",
+      "Avenging Assassin (Heat)",
+      "Avenging Assassin (Combat)",
+      "Avenging Assassin (Fancy)",
+      "Avenging Assassin (Dangerous)"
+     ]
+    },
+    {
+     "code": 17614100,
+     "name": "Scorching Sands",
+     "mesh": "SK_Ch017_OrO1_00",
+     "folder": "Or/O1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch017/GUI/Costume/S/T_ui_Thumb_4_17614100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Scorching Sands (Hero Style)",
+      "Scorching Sands (Heat)",
+      "Scorching Sands (Combat)",
+      "Scorching Sands (Fancy)",
+      "Scorching Sands (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 18,
+   "ch": "Ch018",
+   "name": "Himiko Toga",
+   "face": "https://ultrarumble.com/assets/Character/Ch018/GUI/FaceIcon/T_ui_com_cahraface_Ch018.png",
+   "skins": [
+    {
+     "code": 18000000,
+     "name": "Villain Costume",
+     "mesh": "SK_Ch018_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch018/GUI/Costume/S/T_ui_Thumb_4_18000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Villain Costume (Hero Style)",
+      "Villain Costume (Heat)",
+      "Villain Costume (Combat)",
+      "Villain Costume (Fancy)",
+      "Villain Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 18100100,
+     "name": "Disguise: Camie",
+     "mesh": "SK_Ch018_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch018/GUI/Costume/S/T_ui_Thumb_4_18100100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Disguise: Camie (Hero Style)",
+      "Disguise: Camie (Heat)",
+      "Disguise: Camie (Combat)",
+      "Disguise: Camie (Fancy)",
+      "Disguise: Camie (Dangerous)"
+     ]
+    },
+    {
+     "code": 18101100,
+     "name": "Disguise: Suit",
+     "mesh": "SK_Ch018_FmB1_00",
+     "folder": "Fm/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch018/GUI/Costume/S/T_ui_Thumb_4_18101100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Disguise: Suit (Hero Style)",
+      "Disguise: Suit (Heat)",
+      "Disguise: Suit (Combat)",
+      "Disguise: Suit (Fancy)",
+      "Disguise: Suit (Dangerous)"
+     ]
+    },
+    {
+     "code": 18102100,
+     "name": "Disguise: Duffle Coat",
+     "mesh": "SK_Ch018_FmC1_00",
+     "folder": "Fm/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch018/GUI/Costume/S/T_ui_Thumb_4_18102100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Disguise: Duffle Coat (Hero Style)",
+      "Disguise: Duffle Coat (Heat)",
+      "Disguise: Duffle Coat (Combat)",
+      "Disguise: Duffle Coat (Fancy)",
+      "Disguise: Duffle Coat (Dangerous)"
+     ]
+    },
+    {
+     "code": 18103100,
+     "name": "Uniform: Damaged",
+     "mesh": "SK_Ch018_FmD1_00",
+     "folder": "Fm/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch018/GUI/Costume/S/T_ui_Thumb_4_18103100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Uniform: Damaged (Hero Style)",
+      "Uniform: Damaged (Heat)",
+      "Uniform: Damaged (Combat)",
+      "Uniform: Damaged (Fancy)",
+      "Uniform: Damaged (Dangerous)"
+     ]
+    },
+    {
+     "code": 18305100,
+     "name": "Christmas Santa Costume",
+     "mesh": "SK_Ch018_SpF1_00",
+     "folder": "Sp/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch018/GUI/Costume/S/T_ui_Thumb_4_18305100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Christmas Santa Costume (Hero Style)",
+      "Christmas Santa Costume (Heat)",
+      "Christmas Santa Costume (Combat)",
+      "Christmas Santa Costume (Fancy)",
+      "Christmas Santa Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 18603100,
+     "name": "Cyberpunk",
+     "mesh": "SK_Ch018_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch018/GUI/Costume/S/T_ui_Thumb_4_18603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyberpunk (Hero Style)",
+      "Cyberpunk (Heat)",
+      "Cyberpunk (Combat)",
+      "Cyberpunk (Fancy)",
+      "Cyberpunk (Dangerous)"
+     ]
+    },
+    {
+     "code": 18604100,
+     "name": "Dark Night Assassin",
+     "mesh": "SK_Ch018_OrE1_00",
+     "folder": "Or/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch018/GUI/Costume/S/T_ui_Thumb_4_18604100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Dark Night Assassin (Hero Style)",
+      "Dark Night Assassin (Heat)",
+      "Dark Night Assassin (Fancy)"
+     ]
+    },
+    {
+     "code": 18607100,
+     "name": "Quirk Boost Gear",
+     "mesh": "SK_Ch018_OrH1_00",
+     "folder": "Or/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch018/GUI/Costume/S/T_ui_Thumb_4_18607100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Quirk Boost Gear (Hero Style)",
+      "Quirk Boost Gear (Heat)",
+      "Quirk Boost Gear (Combat)",
+      "Quirk Boost Gear (Fancy)",
+      "Quirk Boost Gear (Dangerous)"
+     ]
+    },
+    {
+     "code": 18614100,
+     "name": "Scorching Sands",
+     "mesh": "SK_Ch018_OrO1_00",
+     "folder": "Or/O1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch018/GUI/Costume/S/T_ui_Thumb_4_18614100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Scorching Sands (Fancy)"
+     ]
+    },
+    {
+     "code": 18615100,
+     "name": "Villain Pirates",
+     "mesh": "SK_Ch018_OrP1_00",
+     "folder": "Or/P1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch018/GUI/Costume/S/T_ui_Thumb_4_18615100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Villain Pirates (Hero Style)",
+      "Villain Pirates (Heat)",
+      "Villain Pirates (Combat)",
+      "Villain Pirates (Fancy)",
+      "Villain Pirates (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 23,
+   "ch": "Ch023",
+   "name": "Endeavor",
+   "face": "https://ultrarumble.com/assets/Character/Ch023/GUI/FaceIcon/T_ui_com_cahraface_Ch023.png",
+   "skins": [
+    {
+     "code": 23000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch023_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch023/GUI/Costume/S/T_ui_Thumb_4_23000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 23000100,
+     "name": "Hero Costume (Undamaged ver.)",
+     "mesh": "SK_Ch023_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch023/GUI/Costume/S/T_ui_Thumb_4_23000100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Hero Costume (Undamaged ver.) (Villain Style)"
+     ]
+    },
+    {
+     "code": 23001100,
+     "name": "Hero Costume Alpha ver.",
+     "mesh": "SK_Ch023_EqB1_00",
+     "folder": "Eq/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch023/GUI/Costume/S/T_ui_Thumb_4_23001100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Hero Costume Alpha ver. (Villain Style)",
+      "Hero Costume Alpha ver. (Heat)",
+      "Hero Costume Alpha ver. (Combat)",
+      "Hero Costume Alpha ver. (Fancy)",
+      "Hero Costume Alpha ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 23002100,
+     "name": "Hero Costume (No Flames ver.)",
+     "mesh": "SK_Ch023_EqC1_00",
+     "folder": "Eq/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch023/GUI/Costume/S/T_ui_Thumb_4_23002100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Costume (No Flames ver.) (Fancy)"
+     ]
+    },
+    {
+     "code": 23003100,
+     "name": "Undefeatable",
+     "mesh": "SK_Ch023_EqD1_00",
+     "folder": "Eq/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch023/GUI/Costume/S/T_ui_Thumb_4_23003100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Undefeatable (Villain Style)",
+      "Undefeatable (Heat)",
+      "Undefeatable (Combat)",
+      "Undefeatable (Fancy)",
+      "Undefeatable (Dangerous)"
+     ]
+    },
+    {
+     "code": 23100100,
+     "name": "Casual Wear",
+     "mesh": "SK_Ch023_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch023/GUI/Costume/S/T_ui_Thumb_4_23100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Wear (Villain Style)",
+      "Casual Wear (Heat)",
+      "Casual Wear (Combat)",
+      "Casual Wear (Fancy)",
+      "Casual Wear (Dangerous)"
+     ]
+    },
+    {
+     "code": 23602100,
+     "name": "Fierce Fire General",
+     "mesh": "SK_Ch023_OrC1_00",
+     "folder": "Or/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch023/GUI/Costume/S/T_ui_Thumb_4_23602100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Fierce Fire General (Villain Style)",
+      "Fierce Fire General (Heat)",
+      "Fierce Fire General (Combat)",
+      "Fierce Fire General (Fancy)",
+      "Fierce Fire General (Dangerous)"
+     ]
+    },
+    {
+     "code": 23603100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch023_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch023/GUI/Costume/S/T_ui_Thumb_4_23603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 23607100,
+     "name": "Quirk Assist Gear",
+     "mesh": "SK_Ch023_OrH1_00",
+     "folder": "Or/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch023/GUI/Costume/S/T_ui_Thumb_4_23607100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Quirk Assist Gear (Villain Style)",
+      "Quirk Assist Gear (Heat)",
+      "Quirk Assist Gear (Combat)",
+      "Quirk Assist Gear (Fancy)",
+      "Quirk Assist Gear (Dangerous)"
+     ]
+    },
+    {
+     "code": 23611100,
+     "name": "Leather Style",
+     "mesh": "SK_Ch023_OrL1_00",
+     "folder": "Or/L1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch023/GUI/Costume/S/T_ui_Thumb_4_23611100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Leather Style (Villain Style)",
+      "Leather Style (Heat)",
+      "Leather Style (Combat)",
+      "Leather Style (Fancy)",
+      "Leather Style (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 24,
+   "ch": "Ch024",
+   "name": "Mirio Togata",
+   "face": "https://ultrarumble.com/assets/Character/Ch024/GUI/FaceIcon/T_ui_com_cahraface_Ch024.png",
+   "skins": [
+    {
+     "code": 24000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch024_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch024/GUI/Costume/S/T_ui_Thumb_4_24000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 24100100,
+     "name": "Casual Wear",
+     "mesh": "SK_Ch024_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch024/GUI/Costume/S/T_ui_Thumb_4_24100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Wear (Villain Style)",
+      "Casual Wear (Heat)",
+      "Casual Wear (Combat)",
+      "Casual Wear (Fancy)",
+      "Casual Wear (Dangerous)"
+     ]
+    },
+    {
+     "code": 24304100,
+     "name": "Festival Outfit",
+     "mesh": "SK_Ch024_SpE1_00",
+     "folder": "Sp/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch024/GUI/Costume/S/T_ui_Thumb_4_24304100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Outfit (Villain Style)",
+      "Festival Outfit (Heat)",
+      "Festival Outfit (Combat)",
+      "Festival Outfit (Fancy)",
+      "Festival Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 24308100,
+     "name": "Hero Fest 2019 ver.",
+     "mesh": "SK_Ch024_SpI1_00",
+     "folder": "Sp/I1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch024/GUI/Costume/S/T_ui_Thumb_4_24308100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Fest 2019 ver. (Villain Style)",
+      "Hero Fest 2019 ver. (Heat)",
+      "Hero Fest 2019 ver. (Combat)",
+      "Hero Fest 2019 ver. (Fancy)",
+      "Hero Fest 2019 ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 24401100,
+     "name": "U.A. High Winter Uniform",
+     "mesh": "SK_Ch024_UsB1_00",
+     "folder": "Us/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch024/GUI/Costume/S/T_ui_Thumb_4_24401100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "U.A. High Winter Uniform (Heat)",
+      "U.A. High Winter Uniform (Combat)",
+      "U.A. High Winter Uniform (Dangerous)"
+     ]
+    },
+    {
+     "code": 24603100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch024_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch024/GUI/Costume/S/T_ui_Thumb_4_24603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 25,
+   "ch": "Ch025",
+   "name": "Nejire Hado",
+   "face": "https://ultrarumble.com/assets/Character/Ch025/GUI/FaceIcon/T_ui_com_cahraface_Ch025.png",
+   "skins": [
+    {
+     "code": 25000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch025_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch025/GUI/Costume/S/T_ui_Thumb_4_25000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 25303100,
+     "name": "Festival Yukata",
+     "mesh": "SK_Ch025_SpD1_00",
+     "folder": "Sp/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch025/GUI/Costume/S/T_ui_Thumb_4_25303100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Yukata (Villain Style)",
+      "Festival Yukata (Heat)",
+      "Festival Yukata (Combat)",
+      "Festival Yukata (Fancy)",
+      "Festival Yukata (Dangerous)"
+     ]
+    },
+    {
+     "code": 25306100,
+     "name": "Miss Con Costume",
+     "mesh": "SK_Ch025_SpG1_00",
+     "folder": "Sp/G1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch025/GUI/Costume/S/T_ui_Thumb_4_25306100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Miss Con Costume (Villain Style)",
+      "Miss Con Costume (Heat)",
+      "Miss Con Costume (Combat)",
+      "Miss Con Costume (Fancy)",
+      "Miss Con Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 25308100,
+     "name": "Hero Fest 2019 ver.",
+     "mesh": "SK_Ch025_SpI1_00",
+     "folder": "Sp/I1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch025/GUI/Costume/S/T_ui_Thumb_4_25308100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Fest 2019 ver. (Villain Style)",
+      "Hero Fest 2019 ver. (Heat)",
+      "Hero Fest 2019 ver. (Combat)",
+      "Hero Fest 2019 ver. (Fancy)",
+      "Hero Fest 2019 ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 25401100,
+     "name": "U.A. High Winter Uniform",
+     "mesh": "SK_Ch025_UsB1_00",
+     "folder": "Us/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch025/GUI/Costume/S/T_ui_Thumb_4_25401100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "U.A. High Winter Uniform (Heat)",
+      "U.A. High Winter Uniform (Dangerous)"
+     ]
+    },
+    {
+     "code": 25603100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch025_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch025/GUI/Costume/S/T_ui_Thumb_4_25603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 25608100,
+     "name": "Superstar Idol",
+     "mesh": "SK_Ch025_OrI1_00",
+     "folder": "Or/I1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch025/GUI/Costume/S/T_ui_Thumb_4_25608100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Superstar Idol (Viola)",
+      "Superstar Idol (Scarlet)",
+      "Superstar Idol (Apricot)",
+      "Superstar Idol (Mimosa)",
+      "Superstar Idol (Ranunculus)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 26,
+   "ch": "Ch026",
+   "name": "Tamaki Amajiki",
+   "face": "https://ultrarumble.com/assets/Character/Ch026/GUI/FaceIcon/T_ui_com_cahraface_Ch026.png",
+   "skins": [
+    {
+     "code": 26000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch026_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch026/GUI/Costume/S/T_ui_Thumb_4_26000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 26100100,
+     "name": "Casual Wear",
+     "mesh": "SK_Ch026_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch026/GUI/Costume/S/T_ui_Thumb_4_26100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Wear (Villain Style)",
+      "Casual Wear (Heat)",
+      "Casual Wear (Combat)",
+      "Casual Wear (Fancy)",
+      "Casual Wear (Dangerous)"
+     ]
+    },
+    {
+     "code": 26304100,
+     "name": "Festival Outfit",
+     "mesh": "SK_Ch026_SpE1_00",
+     "folder": "Sp/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch026/GUI/Costume/S/T_ui_Thumb_4_26304100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Outfit (Villain Style)",
+      "Festival Outfit (Heat)",
+      "Festival Outfit (Combat)",
+      "Festival Outfit (Fancy)",
+      "Festival Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 26308100,
+     "name": "Hero Fest 2019 ver.",
+     "mesh": "SK_Ch026_SpI1_00",
+     "folder": "Sp/I1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch026/GUI/Costume/S/T_ui_Thumb_4_26308100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Fest 2019 ver. (Villain Style)",
+      "Hero Fest 2019 ver. (Heat)",
+      "Hero Fest 2019 ver. (Combat)",
+      "Hero Fest 2019 ver. (Fancy)",
+      "Hero Fest 2019 ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 26603100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch026_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch026/GUI/Costume/S/T_ui_Thumb_4_26603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 34,
+   "ch": "Ch034",
+   "name": "Overhaul",
+   "face": "https://ultrarumble.com/assets/Character/Ch034/GUI/FaceIcon/T_ui_com_cahraface_Ch034.png",
+   "skins": [
+    {
+     "code": 34000000,
+     "name": "Villain Costume",
+     "mesh": "SK_Ch034_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch034/GUI/Costume/S/T_ui_Thumb_4_34000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Villain Costume (Hero Style)",
+      "Villain Costume (Heat)",
+      "Villain Costume (Combat)",
+      "Villain Costume (Fancy)",
+      "Villain Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 34004100,
+     "name": "Quirk Fusion ver.",
+     "mesh": "SK_Ch034_EqE1_00",
+     "folder": "Eq/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch034/GUI/Costume/S/T_ui_Thumb_4_34004100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Quirk Fusion ver. (Hero Style)",
+      "Quirk Fusion ver. (Heat)",
+      "Quirk Fusion ver. (Combat)",
+      "Quirk Fusion ver. (Fancy)",
+      "Quirk Fusion ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 34100100,
+     "name": "No-Tie Shirt",
+     "mesh": "SK_Ch034_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch034/GUI/Costume/S/T_ui_Thumb_4_34100100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "No-Tie Shirt (Hero Style)",
+      "No-Tie Shirt (Combat)"
+     ]
+    },
+    {
+     "code": 34601100,
+     "name": "Shinobi",
+     "mesh": "SK_Ch034_OrB1_00",
+     "folder": "Or/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch034/GUI/Costume/S/T_ui_Thumb_4_34601100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Shinobi (Hero Style)",
+      "Shinobi (Heat)",
+      "Shinobi (Combat)",
+      "Shinobi (Fancy)",
+      "Shinobi (Dangerous)"
+     ]
+    },
+    {
+     "code": 34603100,
+     "name": "Cyberpunk",
+     "mesh": "SK_Ch034_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch034/GUI/Costume/S/T_ui_Thumb_4_34603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyberpunk (Hero Style)",
+      "Cyberpunk (Heat)",
+      "Cyberpunk (Combat)",
+      "Cyberpunk (Fancy)",
+      "Cyberpunk (Dangerous)"
+     ]
+    },
+    {
+     "code": 34606100,
+     "name": "Formal Suit",
+     "mesh": "SK_Ch034_OrG1_00",
+     "folder": "Or/G1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch034/GUI/Costume/S/T_ui_Thumb_4_34606100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Formal Suit (Hero Style)",
+      "Formal Suit (Heat)",
+      "Formal Suit (Combat)",
+      "Formal Suit (Fancy)",
+      "Formal Suit (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 37,
+   "ch": "Ch037",
+   "name": "Twice",
+   "face": "https://ultrarumble.com/assets/Character/Ch037/GUI/FaceIcon/T_ui_com_cahraface_Ch037.png",
+   "skins": [
+    {
+     "code": 37000000,
+     "name": "Villain Costume",
+     "mesh": "SK_Ch037_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch037/GUI/Costume/S/T_ui_Thumb_4_37000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Villain Costume (Hero Style)",
+      "Villain Costume (Heat)",
+      "Villain Costume (Combat)",
+      "Villain Costume (Fancy)"
+     ]
+    },
+    {
+     "code": 37000100,
+     "name": "Villain Costume (Handkerchief ver.)",
+     "mesh": "SK_Ch037_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch037/GUI/Costume/S/T_ui_Thumb_4_37000100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Villain Costume (Handkerchief ver.) (Hero Style)",
+      "Villain Costume (Handkerchief ver.) (Heat)",
+      "Villain Costume (Handkerchief ver.) (Fancy)",
+      "Villain Costume (Handkerchief ver.) (Dangerous)"
+     ]
+    },
+    {
+     "code": 37004100,
+     "name": "League of Villains Suit",
+     "mesh": "SK_Ch037_EqE1_00",
+     "folder": "Eq/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch037/GUI/Costume/S/T_ui_Thumb_4_37004100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "League of Villains Suit (Hero Style)",
+      "League of Villains Suit (Heat)",
+      "League of Villains Suit (Combat)",
+      "League of Villains Suit (Fancy)",
+      "League of Villains Suit (Dangerous)"
+     ]
+    },
+    {
+     "code": 37101100,
+     "name": "Paper Bag Disguise",
+     "mesh": "SK_Ch037_FmB1_00",
+     "folder": "Fm/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch037/GUI/Costume/S/T_ui_Thumb_4_37101100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Paper Bag Disguise (Hero Style)",
+      "Paper Bag Disguise (Heat)",
+      "Paper Bag Disguise (Combat)",
+      "Paper Bag Disguise (Fancy)",
+      "Paper Bag Disguise (Dangerous)"
+     ]
+    },
+    {
+     "code": 37603100,
+     "name": "Cyberpunk",
+     "mesh": "SK_Ch037_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch037/GUI/Costume/S/T_ui_Thumb_4_37603100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Cyberpunk (Hero Style)",
+      "Cyberpunk (Heat)"
+     ]
+    },
+    {
+     "code": 37607100,
+     "name": "Quirk Boost Gear",
+     "mesh": "SK_Ch037_OrH1_00",
+     "folder": "Or/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch037/GUI/Costume/S/T_ui_Thumb_4_37607100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Quirk Boost Gear (Hero Style)",
+      "Quirk Boost Gear (Heat)",
+      "Quirk Boost Gear (Combat)",
+      "Quirk Boost Gear (Fancy)",
+      "Quirk Boost Gear (Dangerous)"
+     ]
+    },
+    {
+     "code": 37609100,
+     "name": "Skull and Bones",
+     "mesh": "SK_Ch037_OrJ1_00",
+     "folder": "Or/J1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch037/GUI/Costume/S/T_ui_Thumb_4_37609100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Skull and Bones (Hero Style)",
+      "Skull and Bones (Heat)",
+      "Skull and Bones (Combat)",
+      "Skull and Bones (Fancy)",
+      "Skull and Bones (Dangerous)"
+     ]
+    },
+    {
+     "code": 37614100,
+     "name": "Scorching Sands",
+     "mesh": "SK_Ch037_OrO1_00",
+     "folder": "Or/O1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch037/GUI/Costume/S/T_ui_Thumb_4_37614100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Scorching Sands (Hero Style)",
+      "Scorching Sands (Heat)",
+      "Scorching Sands (Combat)",
+      "Scorching Sands (Fancy)",
+      "Scorching Sands (Dangerous)"
+     ]
+    },
+    {
+     "code": 37615100,
+     "name": "Villain Pirates",
+     "mesh": "SK_Ch037_OrP1_00",
+     "folder": "Or/P1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch037/GUI/Costume/S/T_ui_Thumb_4_37615100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Villain Pirates (Heat)",
+      "Villain Pirates (Fancy)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 38,
+   "ch": "Ch038",
+   "name": "Mr. Compress",
+   "face": "https://ultrarumble.com/assets/Character/Ch038/GUI/FaceIcon/T_ui_com_cahraface_Ch038.png",
+   "skins": [
+    {
+     "code": 38000000,
+     "name": "Villain Costume",
+     "mesh": "SK_Ch038_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch038/GUI/Costume/S/T_ui_Thumb_4_38000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Villain Costume (Hero Style)",
+      "Villain Costume (Heat)",
+      "Villain Costume (Combat)",
+      "Villain Costume (Fancy)",
+      "Villain Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 38004100,
+     "name": "League of Villains Suit",
+     "mesh": "SK_Ch038_EqE1_00",
+     "folder": "Eq/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch038/GUI/Costume/S/T_ui_Thumb_4_38004100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "League of Villains Suit (Hero Style)",
+      "League of Villains Suit (Heat)",
+      "League of Villains Suit (Combat)",
+      "League of Villains Suit (Fancy)",
+      "League of Villains Suit (Dangerous)"
+     ]
+    },
+    {
+     "code": 38005100,
+     "name": "Butler",
+     "mesh": "SK_Ch038_EqF1_00",
+     "folder": "Eq/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch038/GUI/Costume/S/T_ui_Thumb_4_38005100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Butler (Heat)",
+      "Butler (Combat)",
+      "Butler (Fancy)"
+     ]
+    },
+    {
+     "code": 38101100,
+     "name": "Disguise: Sweater",
+     "mesh": "SK_Ch038_FmB1_00",
+     "folder": "Fm/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch038/GUI/Costume/S/T_ui_Thumb_4_38101100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Disguise: Sweater (Hero Style)",
+      "Disguise: Sweater (Heat)",
+      "Disguise: Sweater (Combat)",
+      "Disguise: Sweater (Fancy)",
+      "Disguise: Sweater (Dangerous)"
+     ]
+    },
+    {
+     "code": 38603100,
+     "name": "Cyberpunk",
+     "mesh": "SK_Ch038_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch038/GUI/Costume/S/T_ui_Thumb_4_38603100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Cyberpunk (Hero Style)",
+      "Cyberpunk (Heat)",
+      "Cyberpunk (Fancy)",
+      "Cyberpunk (Dangerous)"
+     ]
+    },
+    {
+     "code": 38609100,
+     "name": "Skull and Bones",
+     "mesh": "SK_Ch038_OrJ1_00",
+     "folder": "Or/J1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch038/GUI/Costume/S/T_ui_Thumb_4_38609100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Skull and Bones (Hero Style)",
+      "Skull and Bones (Combat)",
+      "Skull and Bones (Dangerous)"
+     ]
+    },
+    {
+     "code": 38615100,
+     "name": "Villain Pirates",
+     "mesh": "SK_Ch038_OrP1_00",
+     "folder": "Or/P1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch038/GUI/Costume/S/T_ui_Thumb_4_38615100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Villain Pirates (Hero Style)",
+      "Villain Pirates (Heat)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 43,
+   "ch": "Ch043",
+   "name": "Hawks",
+   "face": "https://ultrarumble.com/assets/Character/Ch043/GUI/FaceIcon/T_ui_com_cahraface_Ch043.png",
+   "skins": [
+    {
+     "code": 43000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch043_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch043/GUI/Costume/S/T_ui_Thumb_4_43000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)"
+     ]
+    },
+    {
+     "code": 43100100,
+     "name": "Casual Style",
+     "mesh": "SK_Ch043_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch043/GUI/Costume/S/T_ui_Thumb_4_43100100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Casual Style (Heat)"
+     ]
+    },
+    {
+     "code": 43301100,
+     "name": "Parallel World",
+     "mesh": "SK_Ch043_SpB1_00",
+     "folder": "Sp/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch043/GUI/Costume/S/T_ui_Thumb_4_43301100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Parallel World (Villain Style)",
+      "Parallel World (Heat)",
+      "Parallel World (Combat)",
+      "Parallel World (Fancy)",
+      "Parallel World (Dangerous)"
+     ]
+    },
+    {
+     "code": 43602100,
+     "name": "Wind General",
+     "mesh": "SK_Ch043_OrC1_00",
+     "folder": "Or/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch043/GUI/Costume/S/T_ui_Thumb_4_43602100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Wind General (Villain Style)",
+      "Wind General (Heat)",
+      "Wind General (Combat)",
+      "Wind General (Fancy)",
+      "Wind General (Dangerous)"
+     ]
+    },
+    {
+     "code": 43603100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch043_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch043/GUI/Costume/S/T_ui_Thumb_4_43603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 43606100,
+     "name": "Formal Suit",
+     "mesh": "SK_Ch043_OrG1_00",
+     "folder": "Or/G1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch043/GUI/Costume/S/T_ui_Thumb_4_43606100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Formal Suit (Villain Style)",
+      "Formal Suit (Heat)",
+      "Formal Suit (Combat)",
+      "Formal Suit (Fancy)",
+      "Formal Suit (Dangerous)"
+     ]
+    },
+    {
+     "code": 43607100,
+     "name": "Quirk Assist Gear",
+     "mesh": "SK_Ch043_OrH1_00",
+     "folder": "Or/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch043/GUI/Costume/S/T_ui_Thumb_4_43607100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Quirk Assist Gear (Villain Style)",
+      "Quirk Assist Gear (Heat)",
+      "Quirk Assist Gear (Combat)",
+      "Quirk Assist Gear (Fancy)",
+      "Quirk Assist Gear (Dangerous)"
+     ]
+    },
+    {
+     "code": 43610100,
+     "name": "Codebreak",
+     "mesh": "SK_Ch043_OrK1_00",
+     "folder": "Or/K1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch043/GUI/Costume/S/T_ui_Thumb_4_43610100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Codebreak (Villain Style)",
+      "Codebreak (Heat)",
+      "Codebreak (Combat)",
+      "Codebreak (Fancy)",
+      "Codebreak (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 46,
+   "ch": "Ch046",
+   "name": "Itsuka Kendo",
+   "face": "https://ultrarumble.com/assets/Character/Ch046/GUI/FaceIcon/T_ui_com_cahraface_Ch046.png",
+   "skins": [
+    {
+     "code": 46000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch046_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch046/GUI/Costume/S/T_ui_Thumb_4_46000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 46000100,
+     "name": "Mask Off",
+     "mesh": "SK_Ch046_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch046/GUI/Costume/S/T_ui_Thumb_4_46000100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Mask Off (Villain Style)",
+      "Mask Off (Heat)",
+      "Mask Off (Combat)",
+      "Mask Off (Fancy)",
+      "Mask Off (Dangerous)"
+     ]
+    },
+    {
+     "code": 46100100,
+     "name": "Casual Wear",
+     "mesh": "SK_Ch046_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch046/GUI/Costume/S/T_ui_Thumb_4_46100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Wear (Villain Style)",
+      "Casual Wear (Heat)",
+      "Casual Wear (Combat)",
+      "Casual Wear (Fancy)",
+      "Casual Wear (Dangerous)"
+     ]
+    },
+    {
+     "code": 46303100,
+     "name": "Festival Yukata",
+     "mesh": "SK_Ch046_SpD1_00",
+     "folder": "Sp/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch046/GUI/Costume/S/T_ui_Thumb_4_46303100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Yukata (Villain Style)",
+      "Festival Yukata (Heat)",
+      "Festival Yukata (Combat)",
+      "Festival Yukata (Fancy)",
+      "Festival Yukata (Dangerous)"
+     ]
+    },
+    {
+     "code": 46400100,
+     "name": "U.A. Summer Uniform",
+     "mesh": "SK_Ch046_UsA1_00",
+     "folder": "Us/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch046/GUI/Costume/S/T_ui_Thumb_4_46400100_S.png",
+     "rarity": "sr",
+     "colors": []
+    },
+    {
+     "code": 46604100,
+     "name": "Adventurer",
+     "mesh": "SK_Ch046_OrE1_00",
+     "folder": "Or/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch046/GUI/Costume/S/T_ui_Thumb_4_46604100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Adventurer (Villain Style)",
+      "Adventurer (Heat)",
+      "Adventurer (Combat)",
+      "Adventurer (Fancy)",
+      "Adventurer (Dangerous)"
+     ]
+    },
+    {
+     "code": 46608100,
+     "name": "Superstar Idol",
+     "mesh": "SK_Ch046_OrI1_00",
+     "folder": "Or/I1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch046/GUI/Costume/S/T_ui_Thumb_4_46608100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Superstar Idol (Viola)",
+      "Superstar Idol (Scarlet)",
+      "Superstar Idol (Apricot)",
+      "Superstar Idol (Mimosa)",
+      "Superstar Idol (Ranunculus)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 100,
+   "ch": "Ch100",
+   "name": "Mt. Lady",
+   "face": "https://ultrarumble.com/assets/Character/Ch100/GUI/FaceIcon/T_ui_com_cahraface_Ch100.png",
+   "skins": [
+    {
+     "code": 100000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch100_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch100/GUI/Costume/S/T_ui_Thumb_4_100000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 100005100,
+     "name": "Kamui Woods-Like Costume",
+     "mesh": "SK_Ch100_EqF1_00",
+     "folder": "Eq/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch100/GUI/Costume/S/T_ui_Thumb_4_100005100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Kamui Woods-Like Costume (Villain Style)",
+      "Kamui Woods-Like Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 100100100,
+     "name": "Casual Wear",
+     "mesh": "SK_Ch100_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch100/GUI/Costume/S/T_ui_Thumb_4_100100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Wear (Villain Style)",
+      "Casual Wear (Heat)",
+      "Casual Wear (Combat)",
+      "Casual Wear (Fancy)",
+      "Casual Wear (Dangerous)"
+     ]
+    },
+    {
+     "code": 100605100,
+     "name": "Party Outfit",
+     "mesh": "SK_Ch100_OrF1_00",
+     "folder": "Or/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch100/GUI/Costume/S/T_ui_Thumb_4_100605100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Party Outfit (Villain Style)",
+      "Party Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 100610100,
+     "name": "Codebreak",
+     "mesh": "SK_Ch100_OrK1_00",
+     "folder": "Or/K1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch100/GUI/Costume/S/T_ui_Thumb_4_100610100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Codebreak (Villain Style)",
+      "Codebreak (Heat)",
+      "Codebreak (Combat)",
+      "Codebreak (Fancy)",
+      "Codebreak (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 101,
+   "ch": "Ch101",
+   "name": "Cementoss",
+   "face": "https://ultrarumble.com/assets/Character/Ch101/GUI/FaceIcon/T_ui_com_cahraface_Ch101.png",
+   "skins": [
+    {
+     "code": 101000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch101_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch101/GUI/Costume/S/T_ui_Thumb_4_101000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 101005100,
+     "name": "Clinging Principal",
+     "mesh": "SK_Ch101_EqF1_00",
+     "folder": "Eq/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch101/GUI/Costume/S/T_ui_Thumb_4_101005100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Clinging Principal (Villain Style)",
+      "Clinging Principal (Heat)",
+      "Clinging Principal (Combat)",
+      "Clinging Principal (Fancy)",
+      "Clinging Principal (Dangerous)"
+     ]
+    },
+    {
+     "code": 101100100,
+     "name": "Day Off",
+     "mesh": "SK_Ch101_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch101/GUI/Costume/S/T_ui_Thumb_4_101100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Day Off (Villain Style)",
+      "Day Off (Heat)",
+      "Day Off (Combat)",
+      "Day Off (Fancy)",
+      "Day Off (Dangerous)"
+     ]
+    },
+    {
+     "code": 101605100,
+     "name": "Party Outfit",
+     "mesh": "SK_Ch101_OrF1_00",
+     "folder": "Or/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch101/GUI/Costume/S/T_ui_Thumb_4_101605100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Party Outfit (Villain Style)",
+      "Party Outfit (Heat)",
+      "Party Outfit (Combat)",
+      "Party Outfit (Fancy)",
+      "Party Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 101607100,
+     "name": "Quirk Assist Gear",
+     "mesh": "SK_Ch101_OrH1_00",
+     "folder": "Or/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch101/GUI/Costume/S/T_ui_Thumb_4_101607100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Quirk Assist Gear (Villain Style)",
+      "Quirk Assist Gear (Heat)",
+      "Quirk Assist Gear (Combat)",
+      "Quirk Assist Gear (Fancy)",
+      "Quirk Assist Gear (Dangerous)"
+     ]
+    },
+    {
+     "code": 101610100,
+     "name": "Codebreak",
+     "mesh": "SK_Ch101_OrK1_00",
+     "folder": "Or/K1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch101/GUI/Costume/S/T_ui_Thumb_4_101610100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Codebreak (Villain Style)",
+      "Codebreak (Heat)",
+      "Codebreak (Combat)",
+      "Codebreak (Fancy)",
+      "Codebreak (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 102,
+   "ch": "Ch102",
+   "name": "Ibara Shiozaki",
+   "face": "https://ultrarumble.com/assets/Character/Ch102/GUI/FaceIcon/T_ui_com_cahraface_Ch102.png",
+   "skins": [
+    {
+     "code": 102000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch102_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch102/GUI/Costume/S/T_ui_Thumb_4_102000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 102003100,
+     "name": "Undefeatable",
+     "mesh": "SK_Ch102_EqD1_00",
+     "folder": "Eq/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch102/GUI/Costume/S/T_ui_Thumb_4_102003100_S.png",
+     "rarity": "sr",
+     "colors": [
+      "Undefeatable (Villain Style)",
+      "Undefeatable (Heat)",
+      "Undefeatable (Combat)",
+      "Undefeatable (Fancy)",
+      "Undefeatable (Dangerous)"
+     ]
+    },
+    {
+     "code": 102100100,
+     "name": "Casual Wear",
+     "mesh": "SK_Ch102_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch102/GUI/Costume/S/T_ui_Thumb_4_102100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Wear (Villain Style)",
+      "Casual Wear (Heat)",
+      "Casual Wear (Combat)",
+      "Casual Wear (Fancy)",
+      "Casual Wear (Dangerous)"
+     ]
+    },
+    {
+     "code": 102303100,
+     "name": "Festival Yukata",
+     "mesh": "SK_Ch102_SpD1_00",
+     "folder": "Sp/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch102/GUI/Costume/S/T_ui_Thumb_4_102303100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Festival Yukata (Villain Style)",
+      "Festival Yukata (Heat)",
+      "Festival Yukata (Combat)",
+      "Festival Yukata (Fancy)",
+      "Festival Yukata (Dangerous)"
+     ]
+    },
+    {
+     "code": 102604100,
+     "name": "Adventurer",
+     "mesh": "SK_Ch102_OrE1_00",
+     "folder": "Or/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch102/GUI/Costume/S/T_ui_Thumb_4_102604100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Adventurer (Villain Style)",
+      "Adventurer (Heat)",
+      "Adventurer (Combat)",
+      "Adventurer (Fancy)",
+      "Adventurer (Dangerous)"
+     ]
+    },
+    {
+     "code": 102608100,
+     "name": "Superstar Idol",
+     "mesh": "SK_Ch102_OrI1_00",
+     "folder": "Or/I1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch102/GUI/Costume/S/T_ui_Thumb_4_102608100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Superstar Idol (Viola)",
+      "Superstar Idol (Scarlet)",
+      "Superstar Idol (Apricot)",
+      "Superstar Idol (Mimosa)",
+      "Superstar Idol (Ranunculus)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 103,
+   "ch": "Ch103",
+   "name": "Kurogiri",
+   "face": "https://ultrarumble.com/assets/Character/Ch103/GUI/FaceIcon/T_ui_com_cahraface_Ch103.png",
+   "skins": [
+    {
+     "code": 103000000,
+     "name": "Villain Costume",
+     "mesh": "SK_Ch103_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch103/GUI/Costume/S/T_ui_Thumb_4_103000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Villain Costume (Hero Style)",
+      "Villain Costume (Heat)",
+      "Villain Costume (Combat)",
+      "Villain Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 103602100,
+     "name": "Commander of Dark Clouds",
+     "mesh": "SK_Ch103_OrC1_00",
+     "folder": "Or/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch103/GUI/Costume/S/T_ui_Thumb_4_103602100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Commander of Dark Clouds (Hero Style)",
+      "Commander of Dark Clouds (Heat)",
+      "Commander of Dark Clouds (Combat)",
+      "Commander of Dark Clouds (Fancy)",
+      "Commander of Dark Clouds (Dangerous)"
+     ]
+    },
+    {
+     "code": 103603100,
+     "name": "Cyberpunk",
+     "mesh": "SK_Ch103_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch103/GUI/Costume/S/T_ui_Thumb_4_103603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyberpunk (Hero Style)",
+      "Cyberpunk (Heat)",
+      "Cyberpunk (Combat)",
+      "Cyberpunk (Fancy)",
+      "Cyberpunk (Dangerous)"
+     ]
+    },
+    {
+     "code": 103609100,
+     "name": "Skull and Bones",
+     "mesh": "SK_Ch103_OrJ1_00",
+     "folder": "Or/J1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch103/GUI/Costume/S/T_ui_Thumb_4_103609100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Skull and Bones (Hero Style)",
+      "Skull and Bones (Heat)",
+      "Skull and Bones (Combat)",
+      "Skull and Bones (Fancy)",
+      "Skull and Bones (Dangerous)"
+     ]
+    },
+    {
+     "code": 103614100,
+     "name": "Scorching Sands",
+     "mesh": "SK_Ch103_OrO1_00",
+     "folder": "Or/O1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch103/GUI/Costume/S/T_ui_Thumb_4_103614100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Scorching Sands (Hero Style)",
+      "Scorching Sands (Heat)",
+      "Scorching Sands (Combat)",
+      "Scorching Sands (Fancy)",
+      "Scorching Sands (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 104,
+   "ch": "Ch104",
+   "name": "Neito Monoma",
+   "face": "https://ultrarumble.com/assets/Character/Ch104/GUI/FaceIcon/T_ui_com_cahraface_Ch104.png",
+   "skins": [
+    {
+     "code": 104000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch104_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch104/GUI/Costume/S/T_ui_Thumb_4_104000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)"
+     ]
+    },
+    {
+     "code": 104200100,
+     "name": "U.A. Track Suit",
+     "mesh": "SK_Ch104_JsA1_00",
+     "folder": "Js/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch104/GUI/Costume/S/T_ui_Thumb_4_104200100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "U.A. Track Suit (Villain Style)"
+     ]
+    },
+    {
+     "code": 104601100,
+     "name": "Shinobi",
+     "mesh": "SK_Ch104_OrB1_00",
+     "folder": "Or/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch104/GUI/Costume/S/T_ui_Thumb_4_104601100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Shinobi (Villain Style)",
+      "Shinobi (Heat)",
+      "Shinobi (Combat)",
+      "Shinobi (Fancy)",
+      "Shinobi (Dangerous)"
+     ]
+    },
+    {
+     "code": 104604100,
+     "name": "Adventurer",
+     "mesh": "SK_Ch104_OrE1_00",
+     "folder": "Or/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch104/GUI/Costume/S/T_ui_Thumb_4_104604100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Adventurer (Villain Style)",
+      "Adventurer (Heat)",
+      "Adventurer (Combat)",
+      "Adventurer (Fancy)",
+      "Adventurer (Dangerous)"
+     ]
+    },
+    {
+     "code": 104605100,
+     "name": "Clown",
+     "mesh": "SK_Ch104_OrF1_00",
+     "folder": "Or/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch104/GUI/Costume/S/T_ui_Thumb_4_104605100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Clown (Villain Style)",
+      "Clown (Heat)",
+      "Clown (Combat)",
+      "Clown (Fancy)",
+      "Clown (Dangerous)"
+     ]
+    },
+    {
+     "code": 104612100,
+     "name": "Casual Style",
+     "mesh": "SK_Ch104_OrM1_00",
+     "folder": "Or/M1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch104/GUI/Costume/S/T_ui_Thumb_4_104612100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Style (Villain Style)",
+      "Casual Style (Heat)",
+      "Casual Style (Combat)",
+      "Casual Style (Fancy)",
+      "Casual Style (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 105,
+   "ch": "Ch105",
+   "name": "Hitoshi Shinso",
+   "face": "https://ultrarumble.com/assets/Character/Ch105/GUI/FaceIcon/T_ui_com_cahraface_Ch105.png",
+   "skins": [
+    {
+     "code": 105000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch105_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch105/GUI/Costume/S/T_ui_Thumb_4_105000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Fancy)"
+     ]
+    },
+    {
+     "code": 105200100,
+     "name": "U.A. Track Suit",
+     "mesh": "SK_Ch105_JsA1_00",
+     "folder": "Js/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch105/GUI/Costume/S/T_ui_Thumb_4_105200100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "U.A. Track Suit (Heat)"
+     ]
+    },
+    {
+     "code": 105600100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch105_OrA1_00",
+     "folder": "Or/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch105/GUI/Costume/S/T_ui_Thumb_4_105600100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 105601100,
+     "name": "Shinobi",
+     "mesh": "SK_Ch105_OrB1_00",
+     "folder": "Or/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch105/GUI/Costume/S/T_ui_Thumb_4_105601100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Shinobi (Villain Style)",
+      "Shinobi (Heat)",
+      "Shinobi (Combat)",
+      "Shinobi (Fancy)",
+      "Shinobi (Dangerous)"
+     ]
+    },
+    {
+     "code": 105604100,
+     "name": "Parallel World",
+     "mesh": "SK_Ch105_OrE1_00",
+     "folder": "Or/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch105/GUI/Costume/S/T_ui_Thumb_4_105604100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Parallel World (Villain Style)",
+      "Parallel World (Heat)",
+      "Parallel World (Combat)",
+      "Parallel World (Fancy)",
+      "Parallel World (Dangerous)"
+     ]
+    },
+    {
+     "code": 105612100,
+     "name": "Casual Style",
+     "mesh": "SK_Ch105_OrM1_00",
+     "folder": "Or/M1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch105/GUI/Costume/S/T_ui_Thumb_4_105612100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Style (Villain Style)",
+      "Casual Style (Heat)",
+      "Casual Style (Combat)",
+      "Casual Style (Fancy)",
+      "Casual Style (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 108,
+   "ch": "Ch108",
+   "name": "Gentle Criminal",
+   "face": "https://ultrarumble.com/assets/Character/Ch108/GUI/FaceIcon/T_ui_com_cahraface_Ch108.png",
+   "skins": [
+    {
+     "code": 108000000,
+     "name": "Villain Costume",
+     "mesh": "SK_Ch108_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch108/GUI/Costume/S/T_ui_Thumb_4_108000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Villain Costume (Hero Style)",
+      "Villain Costume (Combat)",
+      "Villain Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 108100100,
+     "name": "Casual Style",
+     "mesh": "SK_Ch108_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch108/GUI/Costume/S/T_ui_Thumb_4_108100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Style (Hero Style)",
+      "Casual Style (Heat)",
+      "Casual Style (Combat)",
+      "Casual Style (Fancy)",
+      "Casual Style (Dangerous)"
+     ]
+    },
+    {
+     "code": 108607100,
+     "name": "Quirk Boost Gear",
+     "mesh": "SK_Ch108_OrH1_00",
+     "folder": "Or/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch108/GUI/Costume/S/T_ui_Thumb_4_108607100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Quirk Boost Gear (Hero Style)",
+      "Quirk Boost Gear (Heat)",
+      "Quirk Boost Gear (Combat)",
+      "Quirk Boost Gear (Fancy)",
+      "Quirk Boost Gear (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 109,
+   "ch": "Ch109",
+   "name": "Present Mic",
+   "face": "https://ultrarumble.com/assets/Character/Ch109/GUI/FaceIcon/T_ui_com_cahraface_Ch109.png",
+   "skins": [
+    {
+     "code": 109000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch109_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch109/GUI/Costume/S/T_ui_Thumb_4_109000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 109100100,
+     "name": "Casual Wear",
+     "mesh": "SK_Ch109_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch109/GUI/Costume/S/T_ui_Thumb_4_109100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Wear (Villain Style)",
+      "Casual Wear (Heat)",
+      "Casual Wear (Combat)",
+      "Casual Wear (Fancy)",
+      "Casual Wear (Dangerous)"
+     ]
+    },
+    {
+     "code": 109602100,
+     "name": "Commander of Chaos",
+     "mesh": "SK_Ch109_OrC1_00",
+     "folder": "Or/C1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch109/GUI/Costume/S/T_ui_Thumb_4_109602100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Commander of Chaos (Villain Style)",
+      "Commander of Chaos (Heat)",
+      "Commander of Chaos (Combat)",
+      "Commander of Chaos (Fancy)",
+      "Commander of Chaos (Dangerous)"
+     ]
+    },
+    {
+     "code": 109603100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch109_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch109/GUI/Costume/S/T_ui_Thumb_4_109603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 109605100,
+     "name": "Party Outfit",
+     "mesh": "SK_Ch109_OrF1_00",
+     "folder": "Or/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch109/GUI/Costume/S/T_ui_Thumb_4_109605100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Party Outfit (Villain Style)",
+      "Party Outfit (Heat)",
+      "Party Outfit (Combat)",
+      "Party Outfit (Fancy)",
+      "Party Outfit (Dangerous)"
+     ]
+    },
+    {
+     "code": 109607100,
+     "name": "Quirk Assist Gear",
+     "mesh": "SK_Ch109_OrH1_00",
+     "folder": "Or/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch109/GUI/Costume/S/T_ui_Thumb_4_109607100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Quirk Assist Gear (Villain Style)",
+      "Quirk Assist Gear (Heat)",
+      "Quirk Assist Gear (Combat)",
+      "Quirk Assist Gear (Fancy)",
+      "Quirk Assist Gear (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 111,
+   "ch": "Ch111",
+   "name": "Mirko",
+   "face": "https://ultrarumble.com/assets/Character/Ch111/GUI/FaceIcon/T_ui_com_cahraface_Ch111.png",
+   "skins": [
+    {
+     "code": 111000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch111_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch111/GUI/Costume/S/T_ui_Thumb_4_111000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)"
+     ]
+    },
+    {
+     "code": 111000100,
+     "name": "Hero Costume Final Battle ver.",
+     "mesh": "SK_Ch111_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch111/GUI/Costume/S/T_ui_Thumb_4_111000100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Costume Final Battle ver. (Villain Style)",
+      "Hero Costume Final Battle ver. (Heat)",
+      "Hero Costume Final Battle ver. (Combat)",
+      "Hero Costume Final Battle ver. (Fancy)",
+      "Hero Costume Final Battle ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 111610100,
+     "name": "Codebreak",
+     "mesh": "SK_Ch111_OrK1_00",
+     "folder": "Or/K1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch111/GUI/Costume/S/T_ui_Thumb_4_111610100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Codebreak (Villain Style)",
+      "Codebreak (Heat)",
+      "Codebreak (Combat)",
+      "Codebreak (Fancy)",
+      "Codebreak (Dangerous)"
+     ]
+    },
+    {
+     "code": 111622100,
+     "name": "Training Outfit",
+     "mesh": "SK_Ch111_OrW1_00",
+     "folder": "Or/W1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch111/GUI/Costume/S/T_ui_Thumb_4_111622100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Training Outfit (Villain Style)",
+      "Training Outfit (Heat)",
+      "Training Outfit (Combat)",
+      "Training Outfit (Fancy)",
+      "Training Outfit (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 114,
+   "ch": "Ch114",
+   "name": "Star and Stripe",
+   "face": "https://ultrarumble.com/assets/Character/Ch114/GUI/FaceIcon/T_ui_com_cahraface_Ch114.png",
+   "skins": [
+    {
+     "code": 114000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch114_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch114/GUI/Costume/S/T_ui_Thumb_4_114000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 114100100,
+     "name": "Casual Style",
+     "mesh": "SK_Ch114_FmA1_00",
+     "folder": "Fm/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch114/GUI/Costume/S/T_ui_Thumb_4_114100100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Casual Style (Villain Style)",
+      "Casual Style (Heat)",
+      "Casual Style (Combat)",
+      "Casual Style (Fancy)",
+      "Casual Style (Dangerous)"
+     ]
+    },
+    {
+     "code": 114603100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch114_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch114/GUI/Costume/S/T_ui_Thumb_4_114603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 114619100,
+     "name": "Playing Cards - Queen",
+     "mesh": "SK_Ch114_OrT1_00",
+     "folder": "Or/T1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch114/GUI/Costume/S/T_ui_Thumb_4_114619100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Playing Cards - Queen (Twilight)",
+      "Playing Cards - Queen (Burning)",
+      "Playing Cards - Queen (Lemongrass)",
+      "Playing Cards - Queen (Marine)",
+      "Playing Cards - Queen (Horizon)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 115,
+   "ch": "Ch115",
+   "name": "Lady Nagant",
+   "face": "https://ultrarumble.com/assets/Character/Ch115/GUI/FaceIcon/T_ui_com_cahraface_Ch115.png",
+   "skins": [
+    {
+     "code": 115000000,
+     "name": "Villain Costume",
+     "mesh": "SK_Ch115_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch115/GUI/Costume/S/T_ui_Thumb_4_115000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Villain Costume (Heat)",
+      "Villain Costume (Combat)",
+      "Villain Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 115000100,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch115_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch115/GUI/Costume/S/T_ui_Thumb_4_115000100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Costume (Hero Style)",
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 115103100,
+     "name": "Hospital Gown",
+     "mesh": "SK_Ch115_FmD1_00",
+     "folder": "Fm/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch115/GUI/Costume/S/T_ui_Thumb_4_115103100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hospital Gown (Hero Style)",
+      "Hospital Gown (Heat)",
+      "Hospital Gown (Combat)",
+      "Hospital Gown (Fancy)",
+      "Hospital Gown (Dangerous)"
+     ]
+    },
+    {
+     "code": 115601100,
+     "name": "Kunoichi",
+     "mesh": "SK_Ch115_OrB1_00",
+     "folder": "Or/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch115/GUI/Costume/S/T_ui_Thumb_4_115601100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Kunoichi (Hero Style)",
+      "Kunoichi (Heat)",
+      "Kunoichi (Combat)",
+      "Kunoichi (Fancy)",
+      "Kunoichi (Dangerous)"
+     ]
+    },
+    {
+     "code": 115603100,
+     "name": "Cyberpunk",
+     "mesh": "SK_Ch115_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch115/GUI/Costume/S/T_ui_Thumb_4_115603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyberpunk (Hero Style)",
+      "Cyberpunk (Heat)",
+      "Cyberpunk (Combat)",
+      "Cyberpunk (Fancy)",
+      "Cyberpunk (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 200,
+   "ch": "Ch200",
+   "name": "Armored All Might",
+   "face": "https://ultrarumble.com/assets/Character/Ch200/GUI/FaceIcon/T_ui_com_cahraface_Ch200.png",
+   "skins": [
+    {
+     "code": 200000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch200_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch200/GUI/Costume/S/T_ui_Thumb_4_200000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Villain Style)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)"
+     ]
+    },
+    {
+     "code": 200000100,
+     "name": "Hero Costume Metallic ver.",
+     "mesh": "SK_Ch200_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch200/GUI/Costume/S/T_ui_Thumb_4_200000100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Hero Costume Metallic ver. (Ruby Iron)",
+      "Hero Costume Metallic ver. (Amber Steel)",
+      "Hero Costume Metallic ver. (Sapphire Chrome)",
+      "Hero Costume Metallic ver. (Opal Gold)",
+      "Hero Costume Metallic ver. (Emerald Metal)"
+     ]
+    },
+    {
+     "code": 200001100,
+     "name": "Hero Costume Camouflage ver.",
+     "mesh": "SK_Ch200_EqB1_00",
+     "folder": "Eq/B1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch200/GUI/Costume/S/T_ui_Thumb_4_200001100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Costume Camouflage ver. (Villain Style)",
+      "Hero Costume Camouflage ver. (Heat)",
+      "Hero Costume Camouflage ver. (Combat)",
+      "Hero Costume Camouflage ver. (Fancy)",
+      "Hero Costume Camouflage ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 200003100,
+     "name": "Hero Costume Damaged ver.",
+     "mesh": "SK_Ch200_EqD1_00",
+     "folder": "Eq/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch200/GUI/Costume/S/T_ui_Thumb_4_200003100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Costume Damaged ver. (Villain Style)",
+      "Hero Costume Damaged ver. (Heat)",
+      "Hero Costume Damaged ver. (Combat)",
+      "Hero Costume Damaged ver. (Fancy)",
+      "Hero Costume Damaged ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 200603100,
+     "name": "Cyber Hero Costume",
+     "mesh": "SK_Ch200_OrD1_00",
+     "folder": "Or/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch200/GUI/Costume/S/T_ui_Thumb_4_200603100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Cyber Hero Costume (Villain Style)",
+      "Cyber Hero Costume (Heat)",
+      "Cyber Hero Costume (Combat)",
+      "Cyber Hero Costume (Fancy)",
+      "Cyber Hero Costume (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 201,
+   "ch": "Ch201",
+   "name": "All For One <Youth age>",
+   "face": "https://ultrarumble.com/assets/Character/Ch201/GUI/FaceIcon/T_ui_com_cahraface_Ch201.png",
+   "skins": [
+    {
+     "code": 201000000,
+     "name": "Villain Costume",
+     "mesh": "SK_Ch201_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch201/GUI/Costume/S/T_ui_Thumb_4_201000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Villain Costume (Hero Style)",
+      "Villain Costume (Fancy)",
+      "Villain Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 201000100,
+     "name": "Villain Costume Wearable Ver.",
+     "mesh": "SK_Ch201_EqA1_00",
+     "folder": "Eq/A1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch201/GUI/Costume/S/T_ui_Thumb_4_201000100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Villain Costume Wearable Ver. (Hero Style)",
+      "Villain Costume Wearable Ver. (Heat)",
+      "Villain Costume Wearable Ver. (Combat)",
+      "Villain Costume Wearable Ver. (Fancy)",
+      "Villain Costume Wearable Ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 201004100,
+     "name": "Villain Costume Rewind Ver.",
+     "mesh": "SK_Ch201_EqE1_00",
+     "folder": "Eq/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch201/GUI/Costume/S/T_ui_Thumb_4_201004100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Villain Costume Rewind Ver. (Hero Style)",
+      "Villain Costume Rewind Ver. (Heat)",
+      "Villain Costume Rewind Ver. (Combat)",
+      "Villain Costume Rewind Ver. (Fancy)",
+      "Villain Costume Rewind Ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 201005100,
+     "name": "Formal Suit",
+     "mesh": "SK_Ch201_EqF1_00",
+     "folder": "Eq/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch201/GUI/Costume/S/T_ui_Thumb_4_201005100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Formal Suit (Hero Style)",
+      "Formal Suit (Heat)",
+      "Formal Suit (Combat)",
+      "Formal Suit (Fancy)",
+      "Formal Suit (Dangerous)"
+     ]
+    },
+    {
+     "code": 201614100,
+     "name": "Scorching Sands",
+     "mesh": "SK_Ch201_OrO1_00",
+     "folder": "Or/O1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch201/GUI/Costume/S/T_ui_Thumb_4_201614100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Scorching Sands (Hero Style)",
+      "Scorching Sands (Heat)",
+      "Scorching Sands (Combat)",
+      "Scorching Sands (Fancy)",
+      "Scorching Sands (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 202,
+   "ch": "Ch202",
+   "name": "Izuku Midoriya OFA",
+   "face": "https://ultrarumble.com/assets/Character/Ch202/GUI/FaceIcon/T_ui_com_cahraface_Ch202.png",
+   "skins": [
+    {
+     "code": 202000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch202_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch202/GUI/Costume/S/T_ui_Thumb_4_202000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 202004100,
+     "name": "One For All Final Battle Ver.",
+     "mesh": "SK_Ch202_EqE1_00",
+     "folder": "Eq/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch202/GUI/Costume/S/T_ui_Thumb_4_202004100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "One For All Final Battle Ver. (Villain Style)",
+      "One For All Final Battle Ver. (Heat)",
+      "One For All Final Battle Ver. (Combat)",
+      "One For All Final Battle Ver. (Fancy)",
+      "One For All Final Battle Ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 202005100,
+     "name": "Entrusted Hopes",
+     "mesh": "SK_Ch202_EqF1_00",
+     "folder": "Eq/F1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch202/GUI/Costume/S/T_ui_Thumb_4_202005100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Entrusted Hopes (Villain Style)",
+      "Entrusted Hopes (Heat)",
+      "Entrusted Hopes (Combat)",
+      "Entrusted Hopes (Fancy)",
+      "Entrusted Hopes (Dangerous)"
+     ]
+    },
+    {
+     "code": 202308100,
+     "name": "Hero Fest 2019 ver.",
+     "mesh": "SK_Ch202_SpI1_00",
+     "folder": "Sp/I1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch202/GUI/Costume/S/T_ui_Thumb_4_202308100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Hero Fest 2019 ver. (Villain Style)",
+      "Hero Fest 2019 ver. (Heat)",
+      "Hero Fest 2019 ver. (Combat)",
+      "Hero Fest 2019 ver. (Fancy)",
+      "Hero Fest 2019 ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 202607100,
+     "name": "Quirk Assist Gear OFA Ver.",
+     "mesh": "SK_Ch202_OrH1_00",
+     "folder": "Or/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch202/GUI/Costume/S/T_ui_Thumb_4_202607100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Quirk Assist Gear OFA Ver. (Villain Style)",
+      "Quirk Assist Gear OFA Ver. (Heat)",
+      "Quirk Assist Gear OFA Ver. (Combat)",
+      "Quirk Assist Gear OFA Ver. (Fancy)",
+      "Quirk Assist Gear OFA Ver. (Dangerous)"
+     ]
+    },
+    {
+     "code": 202611100,
+     "name": "Leather Style OFA Ver.",
+     "mesh": "SK_Ch202_OrL1_00",
+     "folder": "Or/L1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch202/GUI/Costume/S/T_ui_Thumb_4_202611100_S.png",
+     "rarity": "essr",
+     "colors": [
+      "Leather Style OFA Ver. (Villain Style)",
+      "Leather Style OFA Ver. (Heat)",
+      "Leather Style OFA Ver. (Combat)"
+     ]
+    },
+    {
+     "code": 202619100,
+     "name": "Playing Cards - Clubs",
+     "mesh": "SK_Ch202_OrT1_00",
+     "folder": "Or/T1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch202/GUI/Costume/S/T_ui_Thumb_4_202619100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Playing Cards - Clubs (Twilight)",
+      "Playing Cards - Clubs (Burning)",
+      "Playing Cards - Clubs (Maple)",
+      "Playing Cards - Clubs (Marine)",
+      "Playing Cards - Clubs (Horizon)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 203,
+   "ch": "Ch203",
+   "name": "Toya Todoroki",
+   "face": "https://ultrarumble.com/assets/Character/Ch203/GUI/FaceIcon/T_ui_com_cahraface_Ch203.png",
+   "skins": [
+    {
+     "code": 203000000,
+     "name": "Villain Costume",
+     "mesh": "SK_Ch203_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch203/GUI/Costume/S/T_ui_Thumb_4_203000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Villain Costume (Heat)",
+      "Villain Costume (Fancy)",
+      "Villain Costume (Dangerous)"
+     ]
+    },
+    {
+     "code": 203004100,
+     "name": "Critical Mass",
+     "mesh": "SK_Ch203_EqE1_00",
+     "folder": "Eq/E1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch203/GUI/Costume/S/T_ui_Thumb_4_203004100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Critical Mass (Hero Style)",
+      "Critical Mass (Heat)",
+      "Critical Mass (Combat)",
+      "Critical Mass (Fancy)",
+      "Critical Mass (Dangerous)"
+     ]
+    },
+    {
+     "code": 203607100,
+     "name": "Quirk Boost Gear",
+     "mesh": "SK_Ch203_OrH1_00",
+     "folder": "Or/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch203/GUI/Costume/S/T_ui_Thumb_4_203607100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Quirk Boost Gear (Hero Style)",
+      "Quirk Boost Gear (Heat)",
+      "Quirk Boost Gear (Combat)",
+      "Quirk Boost Gear (Fancy)",
+      "Quirk Boost Gear (Dangerous)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": 204,
+   "ch": "Ch204",
+   "name": "Shoto Todoroki (Phosphor)",
+   "face": "https://ultrarumble.com/assets/Character/Ch204/GUI/FaceIcon/T_ui_com_cahraface_Ch204.png",
+   "skins": [
+    {
+     "code": 204000000,
+     "name": "Hero Costume",
+     "mesh": "SK_Ch204_Default_00",
+     "folder": "Default",
+     "img": "https://ultrarumble.com/assets/Character/Ch204/GUI/Costume/S/T_ui_Thumb_4_204000000_S.png",
+     "rarity": "c",
+     "colors": [
+      "Hero Costume (Heat)",
+      "Hero Costume (Combat)",
+      "Hero Costume (Fancy)"
+     ]
+    },
+    {
+     "code": 204003100,
+     "name": "Undefeatable",
+     "mesh": "SK_Ch204_EqD1_00",
+     "folder": "Eq/D1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch204/GUI/Costume/S/T_ui_Thumb_4_204003100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Undefeatable (Villain Style)",
+      "Undefeatable (Heat)",
+      "Undefeatable (Combat)",
+      "Undefeatable (Fancy)",
+      "Undefeatable (Dangerous)"
+     ]
+    },
+    {
+     "code": 204607100,
+     "name": "Quirk Assist Gear: Phosphor ver.",
+     "mesh": "SK_Ch204_OrH1_00",
+     "folder": "Or/H1_00",
+     "img": "https://ultrarumble.com/assets/Character/Ch204/GUI/Costume/S/T_ui_Thumb_4_204607100_S.png",
+     "rarity": "ssr",
+     "colors": [
+      "Quirk Assist Gear: Phosphor ver. (Villain Style)",
+      "Quirk Assist Gear: Phosphor ver. (Heat)",
+      "Quirk Assist Gear: Phosphor ver. (Combat)",
+      "Quirk Assist Gear: Phosphor ver. (Fancy)",
+      "Quirk Assist Gear: Phosphor ver. (Dangerous)"
+     ]
+    }
+   ]
+  }
+ ]
+}
